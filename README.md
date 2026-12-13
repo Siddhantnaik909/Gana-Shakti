@@ -1,121 +1,392 @@
-# Gana Shakti website & content manager
+<div align="center">
 
-Next.js storefront with a PostgreSQL-backed product CMS and quotation-enquiry inbox.
+# Gana Shakti
 
-## Run locally
+### Industrial equipment catalogue · Quotation enquiries · Admin CMS
 
-Use Node.js 22.18 or newer (Node 26 is installed in this workspace) and PostgreSQL.
+A Next.js website for browsing Gana Shakti equipment and requesting quotations, with a built-in CMS for products, images, website content and customer enquiries.
 
-1. Run `npm.cmd install` on Windows PowerShell (`npm install` on other shells).
-2. Copy `.env.example` to `.env` and configure `DATABASE_URL`.
-3. Run `npm.cmd run db:push` to create/update the database schema. Review schema changes before applying to a shared database.
-4. Run `npm.cmd run catalog:import` to import the source-backed brochure catalogue.
-5. Run `npm.cmd run content:setup` to initialize website content without overwriting existing edits.
-6. Run `npm.cmd run cms:setup` once to create the first administrator.
-7. Run `npm.cmd run dev` and open http://localhost:3000.
+<kbd>Next.js 16</kbd> &nbsp; <kbd>React 19</kbd> &nbsp; <kbd>TypeScript</kbd> &nbsp; <kbd>PostgreSQL</kbd> &nbsp; <kbd>Drizzle ORM</kbd>
 
-The project is configured and running locally already. Do not rerun setup to change an existing account's password.
+[Get started](#get-started) · [Admin guide](#admin-guide) · [Project folders](#project-folders) · [JSON workflows](#json-workflows) · [Deployment](#deployment)
 
-## Manage website content
+</div>
 
-Open http://localhost:3000/admin. Initial local login details are in `.local/cms-initial-login.txt`; this file is private and ignored by Git. Use **Account** to set your own password after signing in. Passwords are hashed with scrypt, sessions use random tokens stored as hashes in PostgreSQL, and sessions expire after eight hours. Logout and password changes revoke sessions. Login attempts are rate-limited in PostgreSQL.
+---
 
-- **Products → Add product:** enter the name, URL slug, series, department, equipment family and description. New entries start as drafts.
-- **Specifications:** write one `Label | Value` pair per line. Use only confirmed numbers. Leave unavailable figures out.
-- **Options & features:** one entry per line. Distinguish optional configurations from standard equipment.
-- **Images:** upload PNG/JPEG/WebP up to 5 MB or select an existing `/images/brochure/...` path. Put the primary image first. Uploads persist in `.local/media` and are served through `/uploads/...`.
-- **Publish:** check Published and save. Changes appear in the public catalogue. Uncheck to withdraw an entry without deleting its history. Featured selects homepage products.
-- **Revisions:** saves preserve the previous version. Restore an earlier revision as a draft, review it and publish again. Concurrent stale edits are rejected.
-- **Enquiries:** review the customer's message and selected equipment; mark New → Contacted → Quoted → Closed and keep internal notes. Public users cannot read the inbox.
+## What’s included
 
-There is one administrator role in this version. There is no public registration or unauthenticated setup endpoint. The CMS manages products, images, revisions, enquiries, homepage and About content, company contact details, navigation, footer links, contact-page FAQs and enquiry-form wording. Layout structure and application behavior remain implemented in code.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>📦 Equipment catalogue</h3>
+<p>115 brochure-backed products across 15 equipment families. Search, filter, inspect specifications and build a quotation enquiry list.</p>
+<a href="public/gana-shakti-catalogue.pdf">View the source catalogue →</a>
+</td>
+<td width="50%" valign="top">
+<h3>🛠️ Product CMS</h3>
+<p>Edit names, model series, specifications, descriptions and images. Manage drafts, publish products and restore earlier revisions.</p>
+<a href="#products">Product management →</a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3>🖼️ Bulk image uploads</h3>
+<p>Upload up to 100 images per batch. Browse saved images, copy paths, download filename mappings and generate product image-update JSON.</p>
+<a href="#bulk-images">Image upload workflow →</a>
+</td>
+<td valign="top">
+<h3>🔄 Product JSON tools</h3>
+<p>Bulk add and update products without changing code. Validate, review a preview and apply the batch together with revision history.</p>
+<a href="#product-json">Import and export →</a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3>✏️ Editable website content</h3>
+<p>Manage homepage and About content, company contacts, navigation, footer, FAQs and enquiry-form wording through forms or JSON.</p>
+<a href="#website-content">Website content guide →</a>
+</td>
+<td valign="top">
+<h3>📬 Enquiry inbox</h3>
+<p>Review customer messages and selected equipment, update follow-up status and keep internal sales notes behind admin login.</p>
+<a href="#enquiries-and-account">Enquiry management →</a>
+</td>
+</tr>
+</table>
 
-## Catalogue provenance
+> **Quotation-based catalogue:** commercial prices, stock, delivery times and warranties are not invented. This version does not process payments or send enquiry notification emails; enquiries are saved in the CMS inbox.
 
-The source is `public/gana-shakti-catalogue.pdf` (20 pages). There are 115 listed equipment entries across 15 families on pages 4–18. Each imported entry records its brochure page; specifications and images are matched to their visible product blocks. Names and technical ranges are transcribed without inventing specifications for products whose brochure blocks contain no numbers. The duplicated `HPT` and `EWP-SL-M` series are distinguished by descriptive URL slugs, while the source model series is retained.
+## Get started
 
-The brochure does not supply commercial prices, stock counts, delivery times or warranties. These remain unspecified. The storefront uses an **enquiry list** and **quotation request**, with no payment, tax totals, discounts, seeded testimonials or online order confirmation. The old ordering API returns 410. Existing historic orders and real enquiries are preserved in the database.
+### Requirements
 
-`src/db/catalog.json` is the source import. `npm run catalog:import` only inserts missing catalogue slugs and leaves existing CMS edits intact. `npm run catalog:import -- --overwrite` explicitly reapplies brochure data and preserves previous versions as revisions. Every import first backs up the catalogue and business records into `.local/backups`. Known demo records are withdrawn from publication and their exact seeded reviews are removed. Storefront requests never run imports or reseed CMS changes.
+- **Node.js 22.18 or newer** and npm. Node 26 was used for local validation.
+- **PostgreSQL**, with a database created for this application.
+- Git, if cloning the repository.
 
-## Validation
+### 1. Clone and install
 
-- `npm run lint`
-- `npm run typecheck`
-- `npm test` — source integrity, validation, password hashing and upload format tests
-- `npm run test:integration` — needs the local server. Tests login, protected access, draft/publish/edit/restore, stale-edit rejection, image upload, and enquiry follow-up using an isolated temporary admin account.
-- `npm run test:content` — tests content publishing, shared contacts, JSON import/export, validation, concurrent edit protection and revision restore. It restores the original content and removes its temporary account and revisions. Run integration tests against a local/test database.
-- `npm run test:products` — tests protected product JSON export, filtered exports, preview without writes, partial upserts, draft/publication defaults, revisions, preview integrity, stale edits, image references and real transaction rollback using temporary fixtures. Requires a running local server and a local/test database.
-- `npm run build`
+```bash
+git clone https://github.com/Siddhantnaik909/Gana-Shakti.git
+cd Gana-Shakti
+npm install
+```
 
-## Next deployment work
+On Windows PowerShell, use `npm.cmd` if your execution policy blocks `npm.ps1`.
 
-1. Choose the production host and domain; configure HTTPS, `APP_URL` and production `DATABASE_URL`.
-2. Provision persistent storage for `.local/media` (or integrate object storage) and managed PostgreSQL with automated backups. Ephemeral/serverless filesystems are unsuitable for this upload implementation.
-3. Review and version database migrations before production changes; `db:push` is the local setup workflow.
-4. Create a production admin account via the setup CLI, change its password and keep bootstrap files private. Add per-user roles/MFA before giving multiple staff members access.
-5. Configure an email provider and delivery/retry workflow if sales notifications are required. Enquiries currently save to the CMS inbox; no email is sent.
-6. Confirm legal/business copy, commercial quotation terms and equipment variants with the company. Add analytics, monitoring and backup restore checks for launch.
+### 2. Configure your environment
 
-`npm run build` then `npm run start` runs production locally. Use HTTPS when `NODE_ENV=production` because admin session cookies are Secure.
+Copy [.env.example](.env.example) to `.env`:
 
-## Edit website pages and contact details
+```powershell
+# Windows PowerShell
+Copy-Item .env.example .env
+```
 
-Open **Admin → Website content** (`/admin/content`). The six sections are:
+```bash
+# macOS / Linux
+cp .env.example .env
+```
 
-- **Company & contact details:** company name, logo, main and service contacts, address, opening hours, GSTIN/CIN, catalogue link and default search metadata. Phone and email links are derived from these values across the header, footer and Contact page. Optional details can be blank. This does not change your administrator login email or password.
-- **Homepage:** all current section headings, body copy, hero image, captions, button labels/links, solution cards, support cards, trust items, icons, featured-product count and section visibility. Featured products themselves are selected in the product editor.
-- **Contact page & enquiry form:** headings, FAQs, service list, form labels, placeholders, topics and confirmation wording.
-- **Navigation:** desktop/mobile links, category links, quote button and search placeholder.
-- **Footer:** descriptions, link columns, buttons and copyright wording.
-- **About page:** headings, company copy, capability cards, images and buttons.
+Set the database connection to your own PostgreSQL database:
 
-Use the **Form editor** for ordinary changes. List items can be added, removed and reordered. Image fields can upload through the existing media tool. Use **Save & publish content** to apply changes immediately. Each save preserves the previous version. Revision restore republishes the selected version immediately. Stale edits are rejected so another editor's newer save is not silently overwritten.
+```dotenv
+DATABASE_URL=postgresql://postgres:your_password@127.0.0.1:5432/app_db
+CMS_ADMIN_EMAIL=sales@gshakti.in
+# Production only: exact HTTPS origin, without a trailing slash.
+# APP_URL=https://your-domain.example
+```
 
-## JSON content workflow
+| Variable | Purpose |
+| --- | --- |
+| `DATABASE_URL` | Required PostgreSQL connection string. Used by the app and setup scripts. |
+| `CMS_ADMIN_EMAIL` | Optional email for the first admin created by `cms:setup`. Defaults to `sales@gshakti.in`. |
+| `APP_URL` | Expected website origin for request-origin checks. Set it to your production HTTPS origin. |
 
-Yes, JSON manages the structured page content. Each section is stored in PostgreSQL **JSONB**, retaining the database's transactions, authentication and revision history. There is one live source of truth; the application does not write live changes into source-code files.
+Keep `.env` private. It is excluded from Git. If the app reports **DATABASE_URL is required**, check `.env` and restart the server.
 
-1. Open **Website content → Export content JSON** to download the current six sections. The file is an envelope with `schemaVersion: 1` and `content`.
-2. Edit the file in a JSON editor, or edit one section through its **JSON editor** tab. The form and JSON views edit the same content.
-3. On Website content, expand **Import a content JSON file**, choose the exported file or paste its JSON, then choose **Import & publish all sections**.
-4. The server validates the entire file before applying any changes. Unsafe URLs, unsupported image paths, malformed structures and stale imports are rejected. A successful import updates all sections atomically and records prior versions.
+### 3. Initialize a fresh database
 
-`src/content/site-defaults.json` is the version-controlled initial template. `npm run content:setup` inserts missing sections only; it never resets saved content. `GET /api/admin/content` exports current content, and `?template=1` exports defaults. Both require an authenticated admin and return private, non-cached JSON downloads.
+```bash
+npm run db:push
+npm run catalog:import
+npm run content:setup
+npm run cms:setup
+```
 
-These JSON exports contain public website content, not administrator accounts, passwords, enquiries, products or image binaries. Back up PostgreSQL and `.local/media` separately. Product data remains relational for reliable filtering and enquiries; its original brochure import is also JSON at `src/db/catalog.json`.
+| Step | What it does |
+| --- | --- |
+| `db:push` | Creates or updates the schema. Review changes before applying to a shared database. |
+| `catalog:import` | Imports missing brochure products while preserving existing product edits. |
+| `content:setup` | Creates missing website-content sections without overwriting saved content. |
+| `cms:setup` | Creates the first admin only if no admin exists. Writes private bootstrap credentials locally. |
 
-## Bulk product JSON import/export
+Initial credentials are written to `.local/cms-initial-login.txt`, which is ignored by Git. Sign in, then use **Account** to change the password. This file contains the original bootstrap password; it is not updated after a password change. Rerunning setup does not reset an existing account.
 
-Open **Admin → Products → Product JSON tools** (`/admin/products/json`). The product list also has **Export matching JSON**, which exports its current name/series search and publication-status filter.
+### 4. Start the website
 
-1. Download **Export all products JSON** to update existing products, or the **new-product template** to prepare new entries. The template intentionally leaves required values blank so it cannot accidentally publish invented data.
-2. Use the versioned envelope `{"schemaVersion":1,"kind":"gana-shakti-products","products":[...]}`. Keep existing `slug` and `updatedAt` values from the latest export. Match updates by slug, not name or database ID.
-3. Select the file or paste JSON, then choose **Validate & preview import**. No data is written at this stage. Review create/update/unchanged counts, publication changes and before/after fields.
-4. Choose **Apply product changes**. The server checks the signed review, session, 15-minute expiry, payload hash, current database versions and image-file existence again. All changes apply in one transaction, with revision snapshots for updated products. If any row conflicts or fails, the entire batch rolls back.
-5. Export fresh JSON after applying a batch so subsequent edits use current version timestamps.
+```bash
+npm run dev
+```
 
-Existing products support partial updates: omitted fields remain unchanged. Supplied `images`, `specs` and `highlights` arrays replace the entire array. Empty `specs`/`highlights` arrays clear those lists. `images` must retain at least one existing approved file. Omitted products are never deleted, and existing product IDs are preserved.
+| Open | Local URL |
+| --- | --- |
+| Website | <http://localhost:3000> |
+| Equipment catalogue | <http://localhost:3000/products> |
+| Admin login | <http://localhost:3000/admin/login> |
+| Product JSON tools | <http://localhost:3000/admin/products/json> |
+| Image uploads | <http://localhost:3000/admin/media> |
+| Website content | <http://localhost:3000/admin/content> |
 
-New products require `slug`, `name`, `series`, `family`, `categorySlug`, `description` and `images`. New products default to drafts; set the JSON boolean `published: true` only when intentionally publishing the supplied content. Supported optional fields are `specs`, `highlights`, `sourcePage`, `featured` and `published`. Prices, stock counts, reviews, ratings, database IDs and unsupported keys are rejected. A slug cannot be renamed through the importer; use the individual product editor to change a URL.
+If dependencies and the database are already configured, just run `npm run dev`.
 
-Limits: 500 products and 2 MB per batch, 1–12 distinct images, up to 40 unique specification labels and 30 highlights per product. Image files must already exist at approved `/images/brochure/...` or `/uploads/...` paths. JSON does not contain or upload the binaries; upload new files through the existing media controls first. External image URLs, base64, SVG and traversal paths are rejected.
+## Project folders
 
-Endpoints:
+```text
+Gana-Shakti/
+├── docs/
+│   └── product-json-prompts.md       # Reusable catalogue, image-mapping and implementation prompts
+├── public/
+│   ├── gana-shakti-catalogue.pdf     # Original 20-page equipment brochure
+│   ├── images/                      # Catalogue and website assets
+│   └── product-json-prompts.md       # Prompt document served by the website
+├── scripts/
+│   ├── seed.mjs                     # Catalogue import, backups and optional overwrite
+│   ├── content-setup.mjs            # Initialize missing CMS content sections
+│   ├── cms-setup.mjs                # Create the first administrator
+│   └── legacy-catalog-identifiers.json
+├── src/
+│   ├── app/
+│   │   ├── page.tsx                 # Homepage
+│   │   ├── about/                   # Company information
+│   │   ├── products/                # Product list and [slug] detail pages
+│   │   ├── contact/                 # Contact page and enquiry form
+│   │   ├── admin/                   # Protected content management
+│   │   │   ├── products/            # Product editor and JSON tools
+│   │   │   ├── media/               # Bulk image uploads and library
+│   │   │   ├── content/             # Website sections and revision management
+│   │   │   ├── enquiries/           # Sales inbox
+│   │   │   ├── account/             # Password management
+│   │   │   └── login/               # Admin sign-in
+│   │   ├── api/                     # Enquiries, health and protected admin endpoints
+│   │   ├── uploads/[file]/          # Serve uploaded raster images
+│   │   └── globals.css              # Storefront, admin and responsive styles
+│   ├── components/
+│   │   ├── admin/                   # Editors, image manager and JSON review UI
+│   │   └── …                        # Header, footer, gallery, enquiry list and forms
+│   ├── content/
+│   │   └── site-defaults.json        # Initial website-content template
+│   ├── db/
+│   │   ├── schema.ts                # Drizzle database schema
+│   │   ├── index.ts                 # PostgreSQL connection
+│   │   └── catalog.json             # Source-backed brochure import data
+│   └── lib/
+│       ├── cms/                     # Authentication, validation and product/media JSON helpers
+│       └── …                        # Catalogue queries and website-content logic
+├── tests/                           # Unit and isolated integration tests
+├── .local/                          # Runtime files; private and ignored by Git
+│   ├── media/                       # Uploaded images and filename metadata
+│   ├── backups/                     # Catalogue-import backups
+│   └── cms-initial-login.txt         # First-run admin credentials
+├── .env.example                     # Safe environment template
+├── .gitignore                       # Excludes secrets, dependencies and local runtime data
+├── AGENTS.md                        # Instructions for coding agents
+├── drizzle.config.ts                # Database tooling configuration
+├── next.config.ts                   # Next.js configuration
+└── package.json                     # Scripts and dependencies
+```
 
-- `GET /api/admin/products` — authenticated, private/no-store export of published products and drafts, excluding retired demo records; accepts `q` and `status` filters.
-- `GET /api/admin/products?template=1` — authenticated template download.
-- `POST /api/admin/products/import` — authenticated, same-origin JSON endpoint. Send `{action:"preview",document:bundle}` first, then `{action:"apply",document:bundle,token:previewToken}` after review. Every request is bounded and validated.
+The folders `.local/`, `.next/`, `node_modules/`, `tmp/` and `.vercel/` are not committed. Setup and runtime operations create the relevant local folders.
 
-See [the reusable prompts](docs/product-json-prompts.md) for a catalogue-to-JSON prompt and a developer prompt describing implementation of the complete feature. The same document is linked from the admin tools page. Admin JSON export uses a different transport schema from the original brochure seed at `src/db/catalog.json`.
+## Admin guide
 
+### Products
 
-### Bulk image uploads
+Open **Products** at `/admin` to search by name/model and filter published products or drafts.
 
-Visit **Admin → Image uploads** (`/admin/media`) or the upload link in Product JSON tools. Select up to 100 PNG/JPEG/WebP files per pending batch (5 MB each). Uploads run sequentially with per-file status and failed-file retries. Successful files are automatically selected; choose existing library images too. Copy individual paths, copy a JSON paths array, or download the filename-to-path manifest. Filenames may repeat safely: storage names use UUIDs.
+1. Choose **Add product**, or open an existing product.
+2. Enter the name, slug, series, department, family and description. New products start as drafts.
+3. Enter specifications as one `Label | Value` pair per line; enter options and features one per line.
+4. Upload PNG/JPEG/WebP images, or select approved existing catalogue paths. Put the primary image first.
+5. Save, review and enable **Published** when ready. Use **Featured** to select homepage equipment.
 
-Optionally assign exact existing product slugs, order the selection with arrows, and copy/download product image-update JSON. Blank slugs are omitted; each product supports up to 12 selected images. Preview and apply using the existing product importer. **Image arrays replace all existing product images**: include any existing brochure/upload paths you want to retain. Uploading alone never updates a product. New products still require their complete product details in the JSON importer.
+Previous versions are kept as revisions. A restored product becomes a draft for review before publication. Stale edits are rejected. Withdrawing a product from publication preserves its record and history.
 
-The library lists the latest 1,000 uploads with original filenames and persists across page reloads. Checkbox selection, order and slug assignments are local to the open page; download the manifest before leaving. Earlier uploads without metadata remain valid in product editors but are not listed in the library. Image files and filename metadata are in `.local/media`; persist and back up this directory in production. Files are publicly accessible by their URLs, so upload product imagery only. Failed network responses can leave an image successfully saved; check the library before retrying to avoid duplicates. No upload deletion endpoint is provided.
+### Website content
 
-Authenticated `GET /api/admin/media` lists the library. Existing `POST /api/admin/media` accepts one multipart `file` per request and returns `path`, `filename`, `size` and `createdAt`; the bulk UI schedules these requests. Both enforce admin login, uploads enforce same origin, and the request stream is bounded before multipart parsing. Actual raster file signatures are checked instead of trusting MIME types. PNG/JPEG/WebP are supported; SVG is rejected. Run `npm run test:media` for isolated upload/library/import-preview integration coverage. Reusable image mapping prompts are in `docs/product-json-prompts.md`.
+Open **Website content** at `/admin/content`.
+
+| Section | Editable content |
+| --- | --- |
+| Company & contact details | Company name, logo, main/service contacts, address, hours, GSTIN/CIN, catalogue link and default search metadata. |
+| Homepage | Hero, headings, copy, images, button links, solution/support cards, trust items, icons, featured-product count and section visibility. |
+| Contact page & enquiry form | Headings, FAQs, service list, form labels, placeholders, topics and confirmation text. |
+| Navigation | Desktop/mobile links, category links, quotation button and search placeholder. |
+| Footer | Descriptions, link columns, buttons and copyright text. |
+| About page | Company copy, capability cards, headings, images and buttons. |
+
+Use the **Form editor** to edit, add, remove or reorder supported items; use the **JSON editor** for structured editing. Both edit the same document. **Save & publish content** applies changes immediately and retains the previous version. Restoring a website-content revision also publishes it immediately.
+
+Shared company contacts update the header, footer and Contact page. Changing company contacts does not change admin login credentials. Layout structure and application behavior remain in code.
+
+### Enquiries and account
+
+- **Enquiries:** review customer messages and selected equipment; track **New → Contacted → Quoted → Closed** and record internal notes.
+- **Account:** change your admin password. Sessions are revoked when the password changes.
+- **Access:** this version has one administrator role, with no public registration or unauthenticated setup endpoint.
+
+## JSON workflows
+
+### Bulk images
+
+Open **Image uploads** at `/admin/media`.
+
+1. Select up to **100 pending PNG/JPEG/WebP images**, each at most **5 MB**.
+2. Upload the batch. Each file has its own status; successful uploads remain saved when other files fail. Retry failed rows after review.
+3. Select uploaded images in the library. Copy individual paths, copy a JSON paths array, or download the original **filename-to-path mapping**.
+4. Optionally enter exact existing product slugs, reorder images with the arrows, and download **product image-update JSON**.
+5. Open **Product JSON tools**, validate the generated JSON, review it and apply.
+
+> **Images arrays replace the full existing list.** Include every image you want to retain for a product, up to 12. Add existing brochure paths to generated JSON before importing if you want to keep them. Uploading images alone does not change products.
+
+The library retains original filenames and shows the latest **1,000 uploads** after reloading. UUID storage names prevent filename collisions. Earlier uploads without metadata remain usable in product editors but are not listed. Selection, order and slug assignments last only while the page is open: download the mapping before leaving. Blank slug assignments are excluded from generated product updates.
+
+Images are public through their URLs. Files and filename metadata persist in `.local/media`; production needs persistent storage. After a lost network response, check the library before retrying to avoid duplicate uploads.
+
+### Product JSON
+
+Open **Products → Product JSON tools** at `/admin/products/json`.
+
+**Export → Edit → Validate & preview → Review → Apply → Export fresh JSON**
+
+Use **Export all products JSON** for existing products or download the blank **new-product template**. **Export matching JSON** on the product list respects its search and publication filter.
+
+```json
+{
+  "schemaVersion": 1,
+  "kind": "gana-shakti-products",
+  "products": [
+    {
+      "slug": "existing-product-slug",
+      "images": ["/uploads/replace-with-an-existing-upload-path.png"]
+    }
+  ]
+}
+```
+
+This example shows the partial-update shape only. Replace its slug and path with real exported values before previewing. Keep `updatedAt` from the latest export when editing an exported product; it detects stale files.
+
+| Rule | Behavior |
+| --- | --- |
+| Matching | Existing `slug` identifies the product. IDs are preserved. Rename slugs through the individual editor. |
+| Partial updates | Omitted fields keep their current values; omitted products are never deleted. |
+| Arrays | Supplied `images`, `specs` and `highlights` replace complete arrays. Empty specs/highlights clear their lists. |
+| New products | Require `slug`, `name`, `series`, `family`, `categorySlug`, `description` and `images`. Default to drafts. |
+| Optional fields | `specs`, `highlights`, `sourcePage`, `featured` and `published`. |
+| Images | Existing approved `/images/brochure/...` or `/uploads/...` files; JSON does not carry image binaries. |
+| Limits | 500 products / 2 MB per batch; 1–12 distinct images, 40 specification labels and 30 highlights per product. |
+| Rejected data | Unsupported fields, invented prices/stock, database IDs, ratings, remote image URLs, base64, SVG and traversal paths. |
+
+Preview writes nothing. Applying requires the signed preview from the same session within **15 minutes**. The server rechecks the payload, database versions and image existence. A successful batch applies atomically and records product revisions; a conflict or failure rolls back the entire batch. Publication changes are shown for review.
+
+### Website-content JSON
+
+Website content uses PostgreSQL **JSONB**, with authenticated edits and revision history. Live changes are not written to source files.
+
+1. Choose **Website content → Export content JSON** to download all six sections.
+2. Edit the versioned export, or use a section’s JSON editor.
+3. On Website content, expand **Import a content JSON file**, upload or paste the export, then choose **Import & publish all sections**.
+
+Content import validates and publishes all six sections together, records revisions and rejects stale or malformed data. It has no separate preview step. Product imports and content imports use different formats; [site-defaults.json](src/content/site-defaults.json) and [catalog.json](src/db/catalog.json) are initialization sources, not interchangeable admin export files.
+
+**Reusable prompts:** [catalogue-to-JSON, image mapping and feature implementation](docs/product-json-prompts.md). The [same prompt document](public/product-json-prompts.md) is linked from the admin tools.
+
+## Catalogue source and data
+
+The [20-page Gana Shakti brochure](public/gana-shakti-catalogue.pdf) supplies **115 products across 15 families**, from pages 4–18. Imported products retain brochure-page references. Specifications and images follow their visible product blocks; missing technical figures are omitted. Duplicate `HPT` and `EWP-SL-M` series retain the original series names with distinct descriptive slugs.
+
+The brochure does not provide commercial prices, stock counts, delivery promises or warranties. The storefront uses an enquiry list and quotation request without seeded testimonials, tax totals, payment or online order confirmation. The legacy ordering API returns `410`; historical orders and real enquiries remain in the database.
+
+`npm run catalog:import` inserts missing product slugs and preserves existing product edits. It also synchronizes brochure categories and retires known demo records. Each run creates a private backup in `.local/backups` first. Storefront requests never reseed data.
+
+<details>
+<summary><strong>Reapply brochure product data intentionally</strong></summary>
+
+```bash
+npm run catalog:import -- --overwrite
+```
+
+This replaces matching products with the source brochure data and saves previous versions as revisions. Use only when you intend to overwrite CMS product edits. Existing orders and enquiries are preserved.
+
+</details>
+
+## Commands and checks
+
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the development server. |
+| `npm run build` | Create a production build. |
+| `npm run start` | Serve the production build locally. |
+| `npm run db:push` | Apply the Drizzle schema for local setup. |
+| `npm run catalog:import` | Import the brochure catalogue. |
+| `npm run content:setup` | Initialize missing website-content sections. |
+| `npm run cms:setup` | Create the first admin account. |
+| `npm run lint` | Run ESLint. |
+| `npm run typecheck` | Check TypeScript types. |
+| `npm test` | Run unit tests for source integrity, security, validation and JSON mappings. |
+| `npm run test:integration` | Test admin access, product lifecycle, revisions, media and enquiry follow-up. |
+| `npm run test:content` | Test content publishing, contacts, JSON, stale edits and restoration. |
+| `npm run test:products` | Test product JSON preview/apply, revisions, conflicts and transaction rollback. |
+| `npm run test:media` | Test upload/library access, invalid files, size limits and product-import compatibility. |
+
+Integration tests require a running local server, `.env` and a local/test PostgreSQL database. They use temporary fixtures and clean them up; content tests temporarily publish content before restoring it. Run them against a test database rather than production. The base URL defaults to `http://localhost:3000`; override it with `TEST_BASE_URL` when needed.
+
+## Deployment
+
+> **Vercel deployment needs additional storage work.** The current uploader writes to `.local/media`. Vercel’s ephemeral/serverless filesystem is not persistent upload storage. Adapt upload, library, image-serving and import-existence checks to object storage before deploying a functioning image CMS there.
+
+| Area | Required production setup |
+| --- | --- |
+| Database | Hosted PostgreSQL, production `DATABASE_URL`, reviewed migrations and automated backups. |
+| Uploads | Persistent `.local/media` on a suitable server, or an object-storage implementation for Vercel. |
+| Application | HTTPS, production `APP_URL`, environment variables and deployment build. |
+| Admin | Run setup against production safely, secure bootstrap credentials and change the initial password. |
+| Notifications | Configure an email provider and retry workflow if sales emails are needed; currently inbox-only. |
+| Operations | Monitoring, backup restore checks, domain configuration and approved business/quotation terms. |
+
+For a persistent server deployment, build and run with:
+
+```bash
+npm run build
+npm run start
+```
+
+Production admin cookies are `Secure`; use HTTPS. Provision roles/MFA before extending access to a larger staff team. Setting up Vercel CLI or its plugin does not migrate the database, upload files or deploy this repository automatically.
+
+## Security and backups
+
+- Passwords use scrypt; random session tokens are stored as hashes in PostgreSQL and expire after eight hours.
+- Admin sessions use HttpOnly cookies. Login attempts are rate-limited, and protected writes check request origin.
+- Product and site-content changes use validation, revisions and stale-edit protection.
+- Uploads check raster signatures and bounded request sizes; SVG is unsupported.
+- Back up **PostgreSQL and `.local/media`**. JSON exports are editing tools and do not replace complete backups.
+- Product/content exports do not contain admin accounts, passwords, customer enquiries or image binaries.
+- Keep `.env`, `.local/`, database dumps, credentials and Vercel state out of Git.
+
+<details>
+<summary><strong>Admin API reference</strong></summary>
+
+All admin endpoints require an authenticated admin. Exports are private and not cached. Website-content imports publish through the admin page’s server action; there is no content POST API route.
+
+| Endpoint | Purpose |
+| --- | --- |
+| `GET /api/admin/products` | Export published products and drafts, excluding retired demo products; supports `q` and `status`. |
+| `GET /api/admin/products?template=1` | Download the blank new-product template. |
+| `POST /api/admin/products/import` | Preview with `{action:"preview", document:bundle}`; apply with `{action:"apply", document:bundle, token:previewToken}`. |
+| `GET /api/admin/media` | List the latest 1,000 uploads with original filenames. |
+| `POST /api/admin/media` | Upload one multipart `file`; returns `path`, `filename`, `size` and `createdAt`. The bulk UI schedules individual requests. |
+| `GET /api/admin/content` | Export all current website-content sections. |
+| `GET /api/admin/content?template=1` | Export website-content defaults. |
+
+</details>
