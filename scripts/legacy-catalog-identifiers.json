@@ -1,0 +1,440 @@
+[
+  {
+    "slug": "reachx-20-electric-reach-truck",
+    "sku": "GS-MH-201",
+    "name": "ReachX 2.0 Electric Reach Truck",
+    "reviews": [
+      {
+        "author": "Ravi Menon",
+        "company": "Nexa Logistics",
+        "role": "Head of Warehouse Operations",
+        "rating": 5,
+        "title": "Two shifts, zero charging drama",
+        "body": "We replaced three lead-acid trucks with two ReachX units. The team charges during lunch and the trucks keep going. Aisle confidence at 8 m was instantly better."
+      },
+      {
+        "author": "Sneha Kulkarni",
+        "company": "Aurum Cold Chain",
+        "role": "Plant Engineering Manager",
+        "rating": 5,
+        "title": "Commissioned inside a weekend",
+        "body": "Gana Shakti's engineers worked around our cold-store windows and handed over trained operators on Monday morning. Paperwork, GST invoice and warranty registration arrived the same week."
+      },
+      {
+        "author": "Imran Qureshi",
+        "company": "Sundar Auto Components",
+        "role": "Maintenance Lead",
+        "rating": 4,
+        "title": "Strong truck, worth specifying the camera",
+        "body": "Excellent hydraulics and very stable mast. I would add the rear camera package from day one for high-rack work \u2014 everything else has been genuinely low maintenance."
+      }
+    ]
+  },
+  {
+    "slug": "pilotx-15-electric-pallet-truck",
+    "sku": "GS-MH-150",
+    "name": "PilotX 1.5T Electric Pallet Truck",
+    "reviews": [
+      {
+        "author": "Deepak Sharma",
+        "company": "Bharat Fresh Distribution",
+        "role": "Depot Manager",
+        "rating": 5,
+        "title": "Perfect for container unloading",
+        "body": "Small, quiet and strong enough for our 1.2 tonne pallets. We bought four and now unload a container in under 40 minutes."
+      },
+      {
+        "author": "Anita Fernandes",
+        "company": "Meridian Pharma",
+        "role": "Facilities Lead",
+        "rating": 5,
+        "title": "Clean, quiet, no fumes",
+        "body": "Indoor pharma warehouse \u2014 this was the only pallet truck that passed our air quality review. The team adopted it in a day."
+      }
+    ]
+  },
+  {
+    "slug": "counterbalance-forklift-35t-diesel",
+    "sku": "GS-MH-350",
+    "name": "Counterbalance Forklift 3.5T Diesel",
+    "reviews": [
+      {
+        "author": "Harpreet Singh",
+        "company": "Vardhman Steel Traders",
+        "role": "Proprietor",
+        "rating": 5,
+        "title": "Takes our yard abuse without complaint",
+        "body": "Dust, uneven concrete, monsoon puddles \u2014 two years in, the truck has only needed scheduled service. The Gana Shakti team responds same day for spares."
+      },
+      {
+        "author": "K. Ramesh",
+        "company": "Coastal Cement Depot",
+        "role": "Operations Manager",
+        "rating": 4,
+        "title": "Good value, specify the clamp",
+        "body": "Solid machine for cement bag handling. The paper-roll clamp option made bag movement far quicker than our old forks."
+      }
+    ]
+  },
+  {
+    "slug": "hp25-hand-pallet-truck",
+    "sku": "GS-MH-025",
+    "name": "HP25 Hand Pallet Truck",
+    "reviews": [
+      {
+        "author": "Nisha Agarwal",
+        "company": "UrbanCart Retail",
+        "role": "Supply Chain Lead",
+        "rating": 5,
+        "title": "Bought 24 for our store network",
+        "body": "Uniform quality across the batch, delivered to nine cities in one week. Our store teams find them light and easy to steer."
+      },
+      {
+        "author": "Suresh Babu",
+        "company": "Sree Traders",
+        "role": "Partner",
+        "rating": 4,
+        "title": "Does the job daily",
+        "body": "We use it for 500\u2013700 kg loads all day. The pump is smoother than the local brand we replaced."
+      }
+    ]
+  },
+  {
+    "slug": "stacklift-12t-electric-stacker",
+    "sku": "GS-MH-120",
+    "name": "StackLift 1.2T Electric Stacker",
+    "reviews": [
+      {
+        "author": "Manoj Verghese",
+        "company": "Kerala Spice Exports",
+        "role": "Plant Manager",
+        "rating": 4,
+        "title": "Added a second racking level",
+        "body": "We gained 40 percent more storage in the same godown. Battery easily covers a full shift of carton stacking."
+      },
+      {
+        "author": "Farah Khan",
+        "company": "Halcyon Printworks",
+        "role": "Production Supervisor",
+        "rating": 5,
+        "title": "Very stable when raised",
+        "body": "Paper reels feel safe at full height. Delivery and demo both happened within ten days of the order."
+      }
+    ]
+  },
+  {
+    "slug": "telescopic-belt-conveyor-8m",
+    "sku": "GS-MH-808",
+    "name": "Telescopic Belt Conveyor 8m",
+    "reviews": [
+      {
+        "author": "Rohit Bhatt",
+        "company": "ShipFast Logistics",
+        "role": "Hub Manager",
+        "rating": 5,
+        "title": "Halved our container turnaround",
+        "body": "From 70 minutes to under 35 per container. The team stopped complaining about shoulder strain. Installation was tidy and on schedule."
+      },
+      {
+        "author": "Priyanka Das",
+        "company": "Eastline Couriers",
+        "role": "Network Head",
+        "rating": 4,
+        "title": "Great throughput, plan your power",
+        "body": "You need a dedicated three-phase line at the dock, which we had to add. Once wired, the conveyor has been excellent."
+      }
+    ]
+  },
+  {
+    "slug": "towpro-3t-tow-tractor",
+    "sku": "GS-MH-300",
+    "name": "TowPro 3T Tow Tractor",
+    "reviews": [
+      {
+        "author": "Vivek Nair",
+        "company": "Peninsula Foods",
+        "role": "Logistics Head",
+        "rating": 5,
+        "title": "Replaced four hand-pulled trolleys",
+        "body": "One tow tractor and three trailers now cover a route that used four people. Battery lasts our 9-hour shift with charge to spare."
+      },
+      {
+        "author": "Sandeep Yadav",
+        "company": "Northgate Auto Parts",
+        "role": "Stores Manager",
+        "rating": 4,
+        "title": "Very manoeuvrable",
+        "body": "Gets around our tight dispatch corner easily. Suspension is basic but acceptable on concrete."
+      }
+    ]
+  },
+  {
+    "slug": "slider-10-electric-scissor-lift",
+    "sku": "GS-EWP-1010",
+    "name": "Slider 10 Electric Scissor Lift",
+    "reviews": [
+      {
+        "author": "Meera Krishnan",
+        "company": "Aurum Malls",
+        "role": "Facilities Director",
+        "rating": 5,
+        "title": "Our atriums finally have a safe solution",
+        "body": "We use it for sky-lighting and signage across three malls. Non-marking tyres were non-negotiable and these leave the marble untouched."
+      },
+      {
+        "author": "Joseph D'Souza",
+        "company": "Vertex Data Centres",
+        "role": "Critical Facilities Manager",
+        "rating": 5,
+        "title": "Trained handover was excellent",
+        "body": "The Gana Shakti engineer spent a full afternoon on safe operation and emergency lowering. Documentation for our audit was ready the same day."
+      },
+      {
+        "author": "Tanvir Ahmad",
+        "company": "Nova Cold Storage",
+        "role": "Maintenance Engineer",
+        "rating": 4,
+        "title": "Reliable indoors, slow on ramps",
+        "body": "Excellent for indoor maintenance work. If you have steep ramps, ask for the rough-terrain variant instead."
+      }
+    ]
+  },
+  {
+    "slug": "articulated-boom-lift-16m",
+    "sku": "GS-EWP-1616",
+    "name": "Articulating Boom Lift 16m",
+    "reviews": [
+      {
+        "author": "Ajay Chauhan",
+        "company": "Skyline Facades",
+        "role": "Project Director",
+        "rating": 5,
+        "title": "The reach we needed for podium work",
+        "body": "Articulation gets us over parapets without extra staging. Site teams now finish a facade panel run in a single shift."
+      },
+      {
+        "author": "Grace Pinto",
+        "company": "Pinto Engineering",
+        "role": "HSE Lead",
+        "rating": 4,
+        "title": "Safe and well-equipped",
+        "body": "Tilt alarms, load sensing and the emergency descent all checked out during our audit. Delivery was two weeks later than quoted."
+      }
+    ]
+  },
+  {
+    "slug": "telescopic-boom-lift-22m",
+    "sku": "GS-EWP-2222",
+    "name": "Telescopic Boom Lift 22m",
+    "reviews": [
+      {
+        "author": "Naveen Shetty",
+        "company": "Coastal Port Services",
+        "role": "Equipment Manager",
+        "rating": 5,
+        "title": "Covers our entire shed roof",
+        "body": "One machine replaced two older booms and a lot of scaffold rental. The outreach is genuinely game-changing."
+      },
+      {
+        "author": "Ishita Roy",
+        "company": "Metro Infra Build",
+        "role": "Procurement Lead",
+        "rating": 4,
+        "title": "Heavy but capable",
+        "body": "Needs a solid outrigger pad plan on soft ground. Performance and build quality have been first rate."
+      }
+    ]
+  },
+  {
+    "slug": "vertical-mast-lift-8m",
+    "sku": "GS-EWP-0808",
+    "name": "Vertical Mast Lift 8m",
+    "reviews": [
+      {
+        "author": "Kavita Pillai",
+        "company": "BrightCare Hospitals",
+        "role": "Facilities Manager",
+        "rating": 5,
+        "title": "Great for our corridors",
+        "body": "Fits in the lift and in narrow service corridors. Maintenance no longer schedules scaffold for simple ceiling jobs."
+      },
+      {
+        "author": "Dinesh Patel",
+        "company": "Orbit IT Park",
+        "role": "Chief Engineer",
+        "rating": 4,
+        "title": "Compact and dependable",
+        "body": "Battery life is sufficient for a day of sprinkler inspections. Wish it had a small deck extension."
+      }
+    ]
+  },
+  {
+    "slug": "trailer-mounted-boom-lift-12m",
+    "sku": "GS-EWP-1212",
+    "name": "Trailer-Mounted Boom Lift 12m",
+    "reviews": [
+      {
+        "author": "Sagar Joshi",
+        "company": "SignCraft India",
+        "role": "Founder",
+        "rating": 5,
+        "title": "Replaced scaffold on every job",
+        "body": "We do six to eight installs a week and this pays for itself in labour saved. Tows beautifully even on highways."
+      },
+      {
+        "author": "Ritu Bansal",
+        "company": "Northline Telecom",
+        "role": "Project Coordinator",
+        "rating": 4,
+        "title": "Ideal for tower maintenance",
+        "body": "Quick outrigger set-up and stable at full height. The basket power socket is a thoughtful touch."
+      }
+    ]
+  },
+  {
+    "slug": "aquaride-60-ride-on-scrubber-dryer",
+    "sku": "GS-FC-600",
+    "name": "AquaRide 60 Ride-On Scrubber Dryer",
+    "reviews": [
+      {
+        "author": "Lakshmi Iyer",
+        "company": "Aurum Retail Group",
+        "role": "Head of Housekeeping",
+        "rating": 5,
+        "title": "Our stores look brand new at opening",
+        "body": "Two machines cover six stores overnight. The squeegee leaves no streaks on our polished tiles \u2014 a first for us."
+      },
+      {
+        "author": "Ashok Reddy",
+        "company": "Vantage Warehousing",
+        "role": "Facility Head",
+        "rating": 5,
+        "title": "Covers 25,000 sq ft before lunch",
+        "body": "We cut outsourced cleaning by two shifts a day. Training was straightforward for our existing staff."
+      },
+      {
+        "author": "Maria Fernandes",
+        "company": "St. Xavier's Convention Centre",
+        "role": "Operations Manager",
+        "rating": 4,
+        "title": "Quiet and quick, slightly wide",
+        "body": "Excellent on large halls. Measure your narrowest doorway before ordering \u2014 we needed a ramp adjustment."
+      }
+    ]
+  },
+  {
+    "slug": "aquawalk-45-walk-behind-scrubber",
+    "sku": "GS-FC-450",
+    "name": "AquaWalk 45 Walk-Behind Scrubber",
+    "reviews": [
+      {
+        "author": "Neelam Verma",
+        "company": "The Ivory Clinic",
+        "role": "Practice Manager",
+        "rating": 5,
+        "title": "Hospital-grade floors, hotel-grade shine",
+        "body": "One pass, no wet floor signs needed. Our housekeeping team of two can now do the entire clinic in under an hour."
+      },
+      {
+        "author": "Aditya Kulkarni",
+        "company": "Kulkarni Motors",
+        "role": "Showroom Manager",
+        "rating": 5,
+        "title": "Customers notice the floor",
+        "body": "Tiles in our showroom have never looked better. The machine is surprisingly easy to steer around cars."
+      }
+    ]
+  },
+  {
+    "slug": "sweepmaster-90-ride-on-sweeper",
+    "sku": "GS-FC-900",
+    "name": "SweepMaster 90 Ride-On Sweeper",
+    "reviews": [
+      {
+        "author": "Prakash Naik",
+        "company": "Western Cement Works",
+        "role": "Plant Maintenance",
+        "rating": 5,
+        "title": "Dust control is the real win",
+        "body": "Our yard used to be a dust bowl by noon. The filter system keeps the air noticeably cleaner, and sweeping now takes one person."
+      },
+      {
+        "author": "Shalini Gupta",
+        "company": "Prime Packaging",
+        "role": "Admin Head",
+        "rating": 4,
+        "title": "Very effective on corrugated waste",
+        "body": "Cleans up offcuts and tape quickly. Turning circle is a little wide for our narrowest aisle."
+      }
+    ]
+  },
+  {
+    "slug": "deepclean-20-carpet-extractor",
+    "sku": "GS-FC-220",
+    "name": "DeepClean 20 Carpet Extractor",
+    "reviews": [
+      {
+        "author": "Zoya Sheikh",
+        "company": "Blue Orchid Hotels",
+        "role": "Housekeeping Manager",
+        "rating": 5,
+        "title": "Corridors dried before guests woke",
+        "body": "We extract our corridor runners overnight and they are completely dry by 6 am. Heated solution makes a visible difference."
+      },
+      {
+        "author": "Mahesh Pawar",
+        "company": "Pawar Facility Services",
+        "role": "Director",
+        "rating": 4,
+        "title": "Good value entr\u00e9e into extraction",
+        "body": "Reliable for a dozen offices. Recovery tank needs emptying more often than larger machines, but the results are there."
+      }
+    ]
+  },
+  {
+    "slug": "vortex-30-wet-dry-vacuum",
+    "sku": "GS-FC-330",
+    "name": "Vortex 30 Wet & Dry Vacuum",
+    "reviews": [
+      {
+        "author": "Ganesh Kamble",
+        "company": "Kamble Contracting",
+        "role": "Site Supervisor",
+        "rating": 5,
+        "title": "Survives site conditions",
+        "body": "We use it for post-tiling cleanup. Handles grout slurry and fine cement dust without clogging. Stainless tank still looks new."
+      },
+      {
+        "author": "Ayesha Nair",
+        "company": "Fresh Pantry Foods",
+        "role": "Quality Manager",
+        "rating": 4,
+        "title": "Strong suction, loud",
+        "body": "Excellent for wet spills in our production area. It is a loud machine, so we schedule cleaning after production hours."
+      }
+    ]
+  },
+  {
+    "slug": "glossline-20-burnisher",
+    "sku": "GS-FC-200",
+    "name": "GlossLine 20 High-Speed Burnisher",
+    "reviews": [
+      {
+        "author": "Roshni Kapoor",
+        "company": "Atelier Boutiques",
+        "role": "Retail Experience Head",
+        "rating": 5,
+        "title": "The shine sells the store",
+        "body": "Our granite floors look like a luxury showroom after burnishing. Staff run it every morning before opening."
+      },
+      {
+        "author": "Biren Shah",
+        "company": "Shah Convention Hall",
+        "role": "Owner",
+        "rating": 4,
+        "title": "Fast gloss, needs a steady hand",
+        "body": "Great results once you learn the pace. Cable management is a small nuisance on large halls."
+      }
+    ]
+  }
+]

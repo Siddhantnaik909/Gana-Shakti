@@ -1,0 +1,415 @@
+{
+  "company": {
+    "name": "Gana Shakti Pvt Ltd",
+    "shortName": "Gana Shakti",
+    "tagline": "Move faster. Store smarter. Operate safer.",
+    "phone": "+91 77380 77624",
+    "email": "sales@gshakti.in",
+    "servicePhone": "",
+    "serviceEmail": "",
+    "address": "",
+    "hours": "",
+    "gstin": "",
+    "cin": "",
+    "logo": "/images/brochure/p1-2.png",
+    "catalogueHref": "/gana-shakti-catalogue.pdf",
+    "defaultSeoTitle": "Gana Shakti | Industrial Equipment",
+    "defaultSeoDescription": "Material handling equipment, elevated work platforms and commercial floor cleaning solutions."
+  },
+  "navigation": {
+    "links": [
+      {
+        "label": "Equipment",
+        "href": "/products"
+      },
+      {
+        "label": "About us",
+        "href": "/about"
+      },
+      {
+        "label": "Service & support",
+        "href": "/contact#service"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
+    ],
+    "quote": {
+      "label": "Get a quote",
+      "href": "/contact"
+    },
+    "solutionsLabel": "OUR SOLUTIONS",
+    "allEquipmentLabel": "All equipment",
+    "catalogueLabel": "Download catalogue",
+    "searchPlaceholder": "Search forklifts, pallet trucks, scrubbers…",
+    "categories": [
+      {
+        "label": "Material Handling",
+        "href": "/products?category=material-handling"
+      },
+      {
+        "label": "Elevated Work Platforms",
+        "href": "/products?category=elevated-work-platform"
+      },
+      {
+        "label": "Commercial Floor Cleaning",
+        "href": "/products?category=commercial-floor-cleaning"
+      }
+    ]
+  },
+  "home": {
+    "seoTitle": "Gana Shakti | Intralogistics & Material Handling Solutions",
+    "seoDescription": "Material handling equipment, elevated work platforms and commercial floor cleaning solutions from Gana Shakti.",
+    "hero": {
+      "eyebrow": "YOUR INTRALOGISTICS PARTNER",
+      "title": "Engineered to keep your operations",
+      "highlight": "moving.",
+      "description": "From the first pallet to the final dispatch. Discover equipment and custom solutions that help you move faster, store smarter and operate safer.",
+      "primary": {
+        "label": "Explore equipment",
+        "href": "/products"
+      },
+      "secondary": {
+        "label": "Discuss your requirement",
+        "href": "/contact"
+      },
+      "trustItems": [
+        "In-house engineering",
+        "Custom-built solutions",
+        "Lifecycle support"
+      ],
+      "image": "/images/brochure/p9-4.png",
+      "imageAlt": "Orange and navy electric forklift from the Gana Shakti equipment brochure",
+      "imageLabel": "BUILT FOR THE EVERYDAY HEAVY LIFT",
+      "noteTitle": "Power meets precision.",
+      "noteText": "Material handling, made for your floor.",
+      "noteLink": {
+        "label": "Explore material handling",
+        "href": "/products?category=material-handling"
+      }
+    },
+    "services": {
+      "enabled": true,
+      "items": [
+        {
+          "icon": "tool",
+          "title": "Built around your process",
+          "text": "Standard equipment and application-specific solutions for the way you work."
+        },
+        {
+          "icon": "shield",
+          "title": "Support beyond delivery",
+          "text": "Preventive maintenance, genuine spares and operator training."
+        },
+        {
+          "icon": "layers",
+          "title": "One partner. More possibilities.",
+          "text": "Material handling, elevated access and floor care under one roof."
+        }
+      ]
+    },
+    "solutions": {
+      "enabled": true,
+      "eyebrow": "01 / OUR SOLUTIONS",
+      "title": "Every operation. The right solution.",
+      "link": {
+        "label": "View all equipment",
+        "href": "/products"
+      },
+      "items": [
+        {
+          "title": "Material handling",
+          "text": "Move, lift and stack with confidence.",
+          "image": "/images/brochure/p9-4.png",
+          "imageAlt": "Material handling forklift",
+          "detail": "Pallet trucks · Stackers · Forklifts",
+          "href": "/products?category=material-handling"
+        },
+        {
+          "title": "Elevated work platforms",
+          "text": "A safer way to reach the next level.",
+          "image": "/images/brochure/p18-3.png",
+          "imageAlt": "Elevated work platform",
+          "detail": "Scissor lifts · Aerial work platforms",
+          "href": "/products?category=elevated-work-platform"
+        },
+        {
+          "title": "Commercial floor cleaning",
+          "text": "Cleaner floors. Smoother operations.",
+          "image": "/images/brochure/p17-3.png",
+          "imageAlt": "Ride-on scrubber dryer",
+          "detail": "Scrubber dryers · Sweepers · Vacuums",
+          "href": "/products?category=commercial-floor-cleaning"
+        }
+      ]
+    },
+    "featured": {
+      "enabled": true,
+      "eyebrow": "02 / EQUIPMENT SPOTLIGHT",
+      "title": "Ready for your next big job.",
+      "link": {
+        "label": "Explore the catalogue",
+        "href": "/products"
+      },
+      "count": 4
+    },
+    "custom": {
+      "enabled": true,
+      "eyebrow": "03 / ENGINEERED AROUND YOU",
+      "title": "Off-the-shelf isn’t always",
+      "highlight": "on the mark.",
+      "paragraphs": [
+        "We don’t force your process to fit our equipment. We engineer equipment to fit your process.",
+        "From custom fork dimensions to specialized attachments and lifting heights, our design and engineering team helps turn your requirement into a practical solution."
+      ],
+      "features": [
+        "Application engineering",
+        "In-house design",
+        "Practical customization"
+      ],
+      "image": "/images/brochure/p6-3.png",
+      "imageAlt": "Customizable material handling stacker",
+      "caption": "YOUR PROCESS. YOUR SPECIFICATION.",
+      "link": {
+        "label": "Let’s build your solution",
+        "href": "/contact"
+      }
+    },
+    "support": {
+      "enabled": true,
+      "eyebrow": "04 / WITH YOU FOR THE LONG RUN",
+      "title": "The equipment is just the beginning.",
+      "description": "Keep your operation moving with support throughout your equipment’s lifecycle.",
+      "items": [
+        {
+          "icon": "tool",
+          "title": "Service & maintenance",
+          "text": "Preventive maintenance, breakdown support and annual maintenance contracts.",
+          "link": {
+            "label": "Talk to our team",
+            "href": "/contact#service"
+          }
+        },
+        {
+          "icon": "settings",
+          "title": "Genuine spare parts",
+          "text": "The right replacement parts to keep your equipment working as intended.",
+          "link": {
+            "label": "Talk to our team",
+            "href": "/contact#service"
+          }
+        },
+        {
+          "icon": "users",
+          "title": "Consultancy & training",
+          "text": "Application guidance and operator training for safer, more effective use.",
+          "link": {
+            "label": "Talk to our team",
+            "href": "/contact#service"
+          }
+        },
+        {
+          "icon": "layers",
+          "title": "Rental solutions",
+          "text": "Discuss equipment rental options for your operational requirements.",
+          "link": {
+            "label": "Talk to our team",
+            "href": "/contact#service"
+          }
+        }
+      ]
+    },
+    "cta": {
+      "enabled": true,
+      "eyebrow": "LET’S MOVE YOUR BUSINESS FORWARD",
+      "title": "One partner. Every warehouse solution.",
+      "description": "Have a machine in mind or a challenge to solve? Start a conversation with Gana Shakti.",
+      "link": {
+        "label": "Discuss your requirement",
+        "href": "/contact"
+      }
+    }
+  },
+  "contact": {
+    "seoTitle": "Contact & Enquiries",
+    "seoDescription": "Discuss equipment, customization, rental, spare parts and service with Gana Shakti.",
+    "eyebrow": "LET’S DISCUSS YOUR REQUIREMENT",
+    "title": "The right solution starts with a conversation.",
+    "description": "New equipment, a custom requirement or support for your existing fleet. Tell us what you need and our team will help with the next step.",
+    "formEyebrow": "TELL US ABOUT YOUR APPLICATION",
+    "formTitle": "Send an enquiry",
+    "formDescription": "Share your load, lift height, working space and timeline. A few details help us understand your application.",
+    "faqEyebrow": "YOUR QUESTIONS, ANSWERED",
+    "faqs": [
+      {
+        "question": "Can you customize equipment for our application?",
+        "answer": "Yes. Customization is a core capability. Share the load, lift height, available space and operating conditions so our engineering team can discuss an appropriate solution."
+      },
+      {
+        "question": "What after-sales support is available?",
+        "answer": "Our offerings include preventive maintenance, breakdown support, annual maintenance contracts, operator training and genuine spare parts. Contact us to discuss support for your equipment."
+      },
+      {
+        "question": "Do you offer rental and consultancy?",
+        "answer": "Yes. Rental and consultancy are part of our offerings. Tell us about your requirement to discuss availability and scope."
+      },
+      {
+        "question": "How do I request a quotation?",
+        "answer": "Use the enquiry form, call us or email our sales team. Include the equipment type, required capacity, lift height, quantity and delivery location if available."
+      }
+    ],
+    "directEyebrow": "DIRECT CONTACT",
+    "directTitle": "Let’s get things moving.",
+    "directDescription": "Talk to our team about equipment, application requirements and quotations.",
+    "serviceEyebrow": "SERVICE & SUPPORT",
+    "serviceTitle": "Here for the entire lifecycle.",
+    "serviceItems": [
+      "Preventive maintenance",
+      "Annual maintenance contracts",
+      "Breakdown support",
+      "Genuine spare parts",
+      "Operator training",
+      "Rental & consultancy"
+    ],
+    "serviceLinkLabel": "Discuss service support",
+    "catalogueEyebrow": "PLAN YOUR NEXT STEP",
+    "catalogueTitle": "Explore the complete range.",
+    "catalogueDescription": "Find material handling equipment, elevated work platforms and commercial floor cleaning solutions in our company catalogue.",
+    "catalogueLabel": "Download catalogue",
+    "browse": {
+      "label": "Browse equipment",
+      "href": "/products"
+    },
+    "form": {
+      "nameLabel": "Full name",
+      "namePlaceholder": "Your full name",
+      "companyLabel": "Company",
+      "companyPlaceholder": "Your company",
+      "emailLabel": "Work email",
+      "emailPlaceholder": "you@company.com",
+      "phoneLabel": "Phone",
+      "phonePlaceholder": "+91 98xxx xxxxx",
+      "topicLabel": "What do you need?",
+      "topics": [
+        "Product enquiry",
+        "Request a quote",
+        "Custom-built solution",
+        "Service & spares",
+        "Fleet rental",
+        "Other"
+      ],
+      "messageLabel": "Details",
+      "messagePlaceholder": "Application, load capacity, facility size, timeline…",
+      "submitLabel": "Send enquiry",
+      "sendingLabel": "Sending…",
+      "footnote": "Our team will review your requirement.",
+      "successMessage": "Thank you. Your enquiry has been received for our team to review."
+    }
+  },
+  "footer": {
+    "description": "Your trusted partner for intralogistics and material handling. From standard equipment to custom solutions.",
+    "equipmentTitle": "Explore equipment",
+    "equipmentLinks": [
+      {
+        "label": "All equipment",
+        "href": "/products"
+      },
+      {
+        "label": "Material handling",
+        "href": "/products?category=material-handling"
+      },
+      {
+        "label": "Elevated work platforms",
+        "href": "/products?category=elevated-work-platform"
+      },
+      {
+        "label": "Commercial floor cleaning",
+        "href": "/products?category=commercial-floor-cleaning"
+      }
+    ],
+    "supportTitle": "How we can help",
+    "supportLinks": [
+      {
+        "label": "Custom-built solutions",
+        "href": "/contact"
+      },
+      {
+        "label": "Service & maintenance",
+        "href": "/contact#service"
+      },
+      {
+        "label": "Genuine spare parts",
+        "href": "/contact#service"
+      },
+      {
+        "label": "Rental & consultancy",
+        "href": "/contact"
+      }
+    ],
+    "ctaTitle": "Let’s find your solution.",
+    "ctaDescription": "Tell us what your operation needs. We’ll help with the next step.",
+    "cta": {
+      "label": "Get in touch",
+      "href": "/contact"
+    },
+    "catalogueLabel": "Download our catalogue",
+    "copyrightNote": "All rights reserved.",
+    "about": {
+      "label": "About Gana Shakti",
+      "href": "/about"
+    }
+  },
+  "about": {
+    "seoTitle": "About Gana Shakti",
+    "seoDescription": "Material handling equipment and application-specific solutions, backed by in-house design, manufacturing and lifecycle support.",
+    "eyebrow": "ABOUT GANA SHAKTI",
+    "title": "Your trusted partner for intralogistics & material handling.",
+    "description": "Standard equipment. Custom-built solutions. One engineering partner for the way your operation works.",
+    "leadEyebrow": "ENGINEERING WITH PURPOSE",
+    "leadTitle": "Your process comes first.",
+    "leadParagraphs": [
+      "Gana Shakti Pvt Ltd is a material handling equipment and solutions company. We offer proven standard equipment alongside customized, application-specific solutions designed around real operational requirements.",
+      "Our strength lies in combining manufacturing capability, application engineering and practical customization to deliver the right solution for each customer."
+    ],
+    "leadLink": {
+      "label": "Discuss your application",
+      "href": "/contact"
+    },
+    "leadImage": "/images/brochure/p9-4.png",
+    "leadImageAlt": "Gana Shakti material handling equipment",
+    "capabilitiesEyebrow": "WHY GANA SHAKTI",
+    "capabilitiesTitle": "Capability that goes beyond a catalogue.",
+    "capabilities": [
+      {
+        "icon": "settings",
+        "title": "In-house design & engineering",
+        "text": "Application engineering and practical customization for your unique lifting, moving and handling challenges."
+      },
+      {
+        "icon": "layers",
+        "title": "Manufacturing expertise",
+        "text": "Robust manufacturing, quality standards and OEM expertise behind material handling equipment."
+      },
+      {
+        "icon": "shield",
+        "title": "Lifecycle support",
+        "text": "Genuine spare parts, preventive maintenance, annual maintenance contracts and operator training."
+      }
+    ],
+    "customImage": "/images/brochure/p14-2.png",
+    "customImageAlt": "Customizable scissor lift table",
+    "customCaption": "CUSTOMIZATION IS OUR CORE CAPABILITY.",
+    "customEyebrow": "STANDARD OR CUSTOM. ALWAYS PURPOSEFUL.",
+    "customTitle": "Know what you need? Have a unique challenge?",
+    "customDescription": "Choose from our range of standard equipment, or work with our engineering team on a customized solution. From fork options and attachments to lifting heights, the specification starts with your application.",
+    "primary": {
+      "label": "Explore equipment",
+      "href": "/products"
+    },
+    "secondary": {
+      "label": "Talk to our team",
+      "href": "/contact"
+    }
+  }
+}

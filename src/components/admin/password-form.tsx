@@ -1,0 +1,4 @@
+"use client";
+import {SubmitButton} from "@/components/admin/submit-button";
+import {changePassword} from "@/app/admin/password-action";
+export function PasswordForm(){return <form action={changePassword} className="admin-password-form"><h2>Change your password</h2><p>Use at least 12 characters. Changing the password signs out all sessions.</p><label>Current password<input className="field" name="currentPassword" type="password" autoComplete="current-password" required maxLength={256}/></label><label>New password<input className="field" name="newPassword" type="password" autoComplete="new-password" required minLength={12} maxLength={256}/></label><label>Confirm new password<input className="field" name="confirmPassword" type="password" autoComplete="new-password" required minLength={12} maxLength={256}/></label><SubmitButton label="Update password & sign out" pendingLabel="Updating…"/></form>;}

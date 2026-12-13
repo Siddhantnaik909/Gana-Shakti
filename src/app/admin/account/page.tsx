@@ -1,0 +1,3 @@
+import {requireAdmin} from "@/lib/cms/auth";
+import {PasswordForm} from "@/components/admin/password-form";
+export default async function AccountPage({searchParams}:{searchParams:Promise<{error?:string}>}){const user=await requireAdmin();const error=(await searchParams).error;const errors:Record<string,string>={rate:"Too many attempts. Please try again later.",match:"Use matching new passwords between 12 and 256 characters.",invalid:"The current password is incorrect."};return <>{error&&<p role="alert" className="form-error mb-5">{errors[error]||"Please try again."}</p>}<header className="admin-page-heading"><div><p className="eyebrow">ADMIN ACCOUNT</p><h1>Account & access</h1><p>Signed in as {user.email}</p></div></header><PasswordForm/></>;}

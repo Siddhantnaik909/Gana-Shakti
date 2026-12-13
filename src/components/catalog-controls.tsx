@@ -1,0 +1,6 @@
+import Link from "next/link";
+import {type ProductFilters} from "@/lib/filters";
+type Category={slug:string;name:string};
+export function CatalogSidebar({filters,categories,families}:{filters:ProductFilters;categories:Category[];families:string[]}) {
+  return <form action="/products" className="catalog-filter-form"><h2>Refine equipment</h2><label>Search<input name="q" type="search" defaultValue={filters.q} placeholder="Name, model or application"/></label><label>Department<select name="category" defaultValue={filters.category}><option value="">All departments</option>{categories.map(c=><option key={c.slug} value={c.slug}>{c.name}</option>)}</select></label><label>Equipment family<select name="family" defaultValue={filters.family}><option value="">All equipment families</option>{families.map(f=><option key={f}>{f}</option>)}</select></label><label>Sort by<select name="sort" defaultValue={filters.sort}><option value="featured">Featured</option><option value="name">Name · A to Z</option></select></label><button className="btn btn-primary">Apply filters</button><Link href="/products" className="text-link">Clear filters</Link><div className="filter-help"><p>Need a custom solution?</p><Link href="/contact">Discuss your application →</Link></div></form>;
+}

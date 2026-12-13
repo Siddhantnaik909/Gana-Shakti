@@ -1,0 +1,4431 @@
+{
+  "categories": [
+    {
+      "slug": "material-handling",
+      "name": "Material Handling",
+      "tagline": "Move, lift, stack and position.",
+      "description": "Pallet trucks, stackers, forklifts, loading bay solutions, goods lifts, drum handling, lift tables, auxiliary equipment and trolleys.",
+      "image": "/images/brochure/p9-4.png",
+      "sortOrder": 1
+    },
+    {
+      "slug": "elevated-work-platform",
+      "name": "Elevated Work Platforms",
+      "tagline": "Safe and practical access at height.",
+      "description": "Push-around and drivable scissor lifts and aerial work platforms. Confirm the configuration and working height for your application.",
+      "image": "/images/brochure/p18-3.png",
+      "sortOrder": 2
+    },
+    {
+      "slug": "commercial-floor-cleaning",
+      "name": "Commercial Floor Cleaning",
+      "tagline": "Cleaning solutions for commercial and industrial spaces.",
+      "description": "Wet and dry vacuum cleaners, scrubber dryers, sweepers and tractor attachments.",
+      "image": "/images/brochure/p17-3.png",
+      "sortOrder": 3
+    }
+  ],
+  "products": [
+    {
+      "slug": "2-5-3-ton-hydraulic-pallet-truck-hpt",
+      "name": "2.5–3 Ton Hydraulic Pallet Truck",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "2-5-3-TON-HYDRAULIC-PALLET-TRUCK-HPT",
+      "series": "HPT",
+      "family": "Pallet trucks",
+      "tagline": "2500–3000 kg · 1150 / 1220 mm",
+      "description": "2.5–3 Ton Hydraulic Pallet Truck, HPT. Capacity: 2500–3000 kg. Fork length: 1150 / 1220 mm. Fork width: 550 / 685 mm. Wheels: PU / Nylon / CI.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p4-14.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "2500–3000 kg"
+        },
+        {
+          "label": "Fork length",
+          "value": "1150 / 1220 mm"
+        },
+        {
+          "label": "Fork width",
+          "value": "550 / 685 mm"
+        },
+        {
+          "label": "Wheels",
+          "value": "PU / Nylon / CI"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": true,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 4,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "5-ton-hydraulic-pallet-truck-hpt",
+      "name": "5 Ton Hydraulic Pallet Truck",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "5-TON-HYDRAULIC-PALLET-TRUCK-HPT",
+      "series": "HPT",
+      "family": "Pallet trucks",
+      "tagline": "5000 kg · 1150 / 1220 mm",
+      "description": "5 Ton Hydraulic Pallet Truck, HPT. Capacity: 5000 kg. Fork length: 1150 / 1220 mm. Fork width: 550 / 685 mm. Wheels: Nylon / UHMW.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p4-6.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "5000 kg"
+        },
+        {
+          "label": "Fork length",
+          "value": "1150 / 1220 mm"
+        },
+        {
+          "label": "Fork width",
+          "value": "550 / 685 mm"
+        },
+        {
+          "label": "Wheels",
+          "value": "Nylon / UHMW"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 4,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "stainless-steel-pallet-truck-ss304-hpt-ss",
+      "name": "Stainless Steel Pallet Truck (SS304)",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "STAINLESS-STEEL-PALLET-TRUCK-SS304-HPT-SS",
+      "series": "HPT-SS",
+      "family": "Pallet trucks",
+      "tagline": "2500–3000 kg · 1150 / 1220 mm",
+      "description": "Stainless Steel Pallet Truck (SS304), HPT-SS. Capacity: 2500–3000 kg. Fork length: 1150 / 1220 mm. Fork width: 550 / 685 mm. Wheels: Alu+PU / CI+PU / Ny+PU / Nylon. Customization available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p4-13.png"
+      ],
+      "highlights": [
+        "Customization available"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "2500–3000 kg"
+        },
+        {
+          "label": "Fork length",
+          "value": "1150 / 1220 mm"
+        },
+        {
+          "label": "Fork width",
+          "value": "550 / 685 mm"
+        },
+        {
+          "label": "Wheels",
+          "value": "Alu+PU / CI+PU / Ny+PU / Nylon"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 4,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "weighing-scale-pallet-truck-hpt-ws",
+      "name": "Weighing Scale Pallet Truck",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "WEIGHING-SCALE-PALLET-TRUCK-HPT-WS",
+      "series": "HPT-WS",
+      "family": "Pallet trucks",
+      "tagline": "2000–2500 kg · 1150 / 1220 mm",
+      "description": "Weighing Scale Pallet Truck, HPT-WS. Capacity: 2000–2500 kg. Fork length: 1150 / 1220 mm. Fork width: 550 / 685 mm. Printer and SS304 options available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p4-3.png"
+      ],
+      "highlights": [
+        "Printer and SS304 options available"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "2000–2500 kg"
+        },
+        {
+          "label": "Fork length",
+          "value": "1150 / 1220 mm"
+        },
+        {
+          "label": "Fork width",
+          "value": "550 / 685 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 4,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "rough-terrain-pallet-truck-rtt",
+      "name": "Rough Terrain Pallet Truck",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "ROUGH-TERRAIN-PALLET-TRUCK-RTT",
+      "series": "RTT",
+      "family": "Pallet trucks",
+      "tagline": "1000–1500 kg · Maximum 1250 mm",
+      "description": "Rough Terrain Pallet Truck, RTT. Capacity: 1000–1500 kg. Fork length: Maximum 1250 mm. Adjustable fork width: 260–680 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p4-4.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1000–1500 kg"
+        },
+        {
+          "label": "Fork length",
+          "value": "Maximum 1250 mm"
+        },
+        {
+          "label": "Adjustable fork width",
+          "value": "260–680 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 4,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "wide-extra-wide-forks-hpt-wf",
+      "name": "Wide / Extra Wide Forks",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "WIDE-EXTRA-WIDE-FORKS-HPT-WF",
+      "series": "HPT-WF",
+      "family": "Pallet trucks",
+      "tagline": "Up to 1250 mm · Up to 2700 mm",
+      "description": "Wide / Extra Wide Forks, HPT-WF. Fork width: Up to 1250 mm. Fork length: Up to 2700 mm. Length can be customized;For oversized pallets",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p4-9.png"
+      ],
+      "highlights": [
+        "Length can be customized",
+        "For oversized pallets"
+      ],
+      "specs": [
+        {
+          "label": "Fork width",
+          "value": "Up to 1250 mm"
+        },
+        {
+          "label": "Fork length",
+          "value": "Up to 2700 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 4,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "narrow-ultra-narrow-forks-hpt-nf",
+      "name": "Narrow / Ultra Narrow Forks",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "NARROW-ULTRA-NARROW-FORKS-HPT-NF",
+      "series": "HPT-NF",
+      "family": "Pallet trucks",
+      "tagline": "Down to 300 mm",
+      "description": "Narrow / Ultra Narrow Forks, HPT-NF. Fork width: Down to 300 mm. For narrow entry points",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p4-11.png"
+      ],
+      "highlights": [
+        "For narrow entry points"
+      ],
+      "specs": [
+        {
+          "label": "Fork width",
+          "value": "Down to 300 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 4,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "extended-long-forks-hpt-lf",
+      "name": "Extended Long Forks",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "EXTENDED-LONG-FORKS-HPT-LF",
+      "series": "HPT-LF",
+      "family": "Pallet trucks",
+      "tagline": "Up to 2700 mm · As required",
+      "description": "Extended Long Forks, HPT-LF. Fork length: Up to 2700 mm. Fork width: As required. For double pallets or oversized loads",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p4-7.png"
+      ],
+      "highlights": [
+        "For double pallets or oversized loads"
+      ],
+      "specs": [
+        {
+          "label": "Fork length",
+          "value": "Up to 2700 mm"
+        },
+        {
+          "label": "Fork width",
+          "value": "As required"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 4,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "compact-short-forks-hpt-mf",
+      "name": "Compact Short Forks",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "COMPACT-SHORT-FORKS-HPT-MF",
+      "series": "HPT-MF",
+      "family": "Pallet trucks",
+      "tagline": "Down to 500 mm",
+      "description": "Compact Short Forks, HPT-MF. Fork length: Down to 500 mm. For small to mid-sized loads",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p4-12.png"
+      ],
+      "highlights": [
+        "For small to mid-sized loads"
+      ],
+      "specs": [
+        {
+          "label": "Fork length",
+          "value": "Down to 500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 4,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "single-fork-pallet-truck-hpt-sf",
+      "name": "Single Fork Pallet Truck",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "SINGLE-FORK-PALLET-TRUCK-HPT-SF",
+      "series": "HPT-SF",
+      "family": "Pallet trucks",
+      "tagline": "300–450 mm",
+      "description": "Single Fork Pallet Truck, HPT-SF. Fork width: 300–450 mm. For half-pallets, special loads or custom narrow skids",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p4-1.png"
+      ],
+      "highlights": [
+        "For half-pallets, special loads or custom narrow skids"
+      ],
+      "specs": [
+        {
+          "label": "Fork width",
+          "value": "300–450 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 4,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "reel-pallet-truck-hpt-reel",
+      "name": "Reel Pallet Truck",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "REEL-PALLET-TRUCK-HPT-REEL",
+      "series": "HPT-REEL",
+      "family": "Pallet trucks",
+      "tagline": "Custom size to roll diameter and width",
+      "description": "Reel Pallet Truck, HPT-REEL. Sizing: Custom size to roll diameter and width. V-shaped forks for secure roll handling;For paper rolls, cable drums and carpet rolls",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p5-26.png"
+      ],
+      "highlights": [
+        "V-shaped forks for secure roll handling",
+        "For paper rolls, cable drums and carpet rolls"
+      ],
+      "specs": [
+        {
+          "label": "Sizing",
+          "value": "Custom size to roll diameter and width"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 5,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "tapered-fork-pallet-truck-hpt-tf",
+      "name": "Tapered Fork Pallet Truck",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "TAPERED-FORK-PALLET-TRUCK-HPT-TF",
+      "series": "HPT-TF",
+      "family": "Pallet trucks",
+      "tagline": "Front / side as required",
+      "description": "Tapered Fork Pallet Truck, HPT-TF. Fork taper: Front / side as required. Sloped, thinner fork tips for pallet openings",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p5-27.png"
+      ],
+      "highlights": [
+        "Sloped, thinner fork tips for pallet openings"
+      ],
+      "specs": [
+        {
+          "label": "Fork taper",
+          "value": "Front / side as required"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 5,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "high-lift-pallet-truck-hpt-hf",
+      "name": "High Lift Pallet Truck",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "HIGH-LIFT-PALLET-TRUCK-HPT-HF",
+      "series": "HPT-HF",
+      "family": "Pallet trucks",
+      "tagline": "Up to 370 mm",
+      "description": "High Lift Pallet Truck, HPT-HF. Lifting height: Up to 370 mm. For elevated load handling and ergonomic positioning",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p5-28.png"
+      ],
+      "highlights": [
+        "For elevated load handling and ergonomic positioning"
+      ],
+      "specs": [
+        {
+          "label": "Lifting height",
+          "value": "Up to 370 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 5,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "low-super-low-profile-pallet-truck-hpt-low",
+      "name": "Low / Super-Low Profile Pallet Truck",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "LOW-SUPER-LOW-PROFILE-PALLET-TRUCK-HPT-LOW",
+      "series": "HPT-LOW",
+      "family": "Pallet trucks",
+      "tagline": "1000–2000 kg · 1150 / 1220 mm",
+      "description": "Low / Super-Low Profile Pallet Truck, HPT-LOW. Capacity: 1000–2000 kg. Fork length: 1150 / 1220 mm. Fork width: 550 / 685 mm. Lowered height: 51 / 35 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p5-34.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1000–2000 kg"
+        },
+        {
+          "label": "Fork length",
+          "value": "1150 / 1220 mm"
+        },
+        {
+          "label": "Fork width",
+          "value": "550 / 685 mm"
+        },
+        {
+          "label": "Lowered height",
+          "value": "51 / 35 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 5,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "semi-electric-pallet-truck-sept",
+      "name": "Semi-Electric Pallet Truck",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "SEMI-ELECTRIC-PALLET-TRUCK-SEPT",
+      "series": "SEPT",
+      "family": "Pallet trucks",
+      "tagline": "2000 kg · 1150 / 1220 mm",
+      "description": "Semi-Electric Pallet Truck, SEPT. Capacity: 2000 kg. Fork length: 1150 / 1220 mm. Fork width: 550 / 685 mm. Battery: 48V 10Ah lithium-ion. Customization and SS304 options available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p5-29.png"
+      ],
+      "highlights": [
+        "Customization and SS304 options available"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "2000 kg"
+        },
+        {
+          "label": "Fork length",
+          "value": "1150 / 1220 mm"
+        },
+        {
+          "label": "Fork width",
+          "value": "550 / 685 mm"
+        },
+        {
+          "label": "Battery",
+          "value": "48V 10Ah lithium-ion"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 5,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "electric-walky-pallet-truck-ept",
+      "name": "Electric Walky Pallet Truck",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "ELECTRIC-WALKY-PALLET-TRUCK-EPT",
+      "series": "EPT",
+      "family": "Pallet trucks",
+      "tagline": "1500–3000 kg · 1150 / 1220 mm",
+      "description": "Electric Walky Pallet Truck, EPT. Capacity: 1500–3000 kg. Fork length: 1150 / 1220 mm. Fork width: 550 / 685 mm. Battery: 48V 10Ah lithium-ion. Larger battery capacity available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p5-31.png"
+      ],
+      "highlights": [
+        "Larger battery capacity available"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1500–3000 kg"
+        },
+        {
+          "label": "Fork length",
+          "value": "1150 / 1220 mm"
+        },
+        {
+          "label": "Fork width",
+          "value": "550 / 685 mm"
+        },
+        {
+          "label": "Battery",
+          "value": "48V 10Ah lithium-ion"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 5,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "scissor-pallet-truck-spt-espt",
+      "name": "Scissor Pallet Truck",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "SCISSOR-PALLET-TRUCK-SPT-ESPT",
+      "series": "SPT / ESPT",
+      "family": "Pallet trucks",
+      "tagline": "1000–1500 kg · 1150 / 1220 mm",
+      "description": "Scissor Pallet Truck, SPT / ESPT. Capacity: 1000–1500 kg. Fork length: 1150 / 1220 mm. Fork width: 550 / 680 mm. Semi-electric version available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p5-36.png",
+        "/images/brochure/p5-37.png"
+      ],
+      "highlights": [
+        "Semi-electric version available"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1000–1500 kg"
+        },
+        {
+          "label": "Fork length",
+          "value": "1150 / 1220 mm"
+        },
+        {
+          "label": "Fork width",
+          "value": "550 / 680 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 5,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "battery-operated-pallet-truck-bopt",
+      "name": "Battery Operated Pallet Truck",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "BATTERY-OPERATED-PALLET-TRUCK-BOPT",
+      "series": "BOPT",
+      "family": "Pallet trucks",
+      "tagline": "2000–3000 kg · 1150 / 1220 mm",
+      "description": "Battery Operated Pallet Truck, BOPT. Capacity: 2000–3000 kg. Fork length: 1150 / 1220 mm. Fork width: 550 / 685 mm. Battery: 24V / 210Ah. EPS optional;Larger battery capacity available;Fork customization available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p5-32.png"
+      ],
+      "highlights": [
+        "EPS optional",
+        "Larger battery capacity available",
+        "Fork customization available"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "2000–3000 kg"
+        },
+        {
+          "label": "Fork length",
+          "value": "1150 / 1220 mm"
+        },
+        {
+          "label": "Fork width",
+          "value": "550 / 685 mm"
+        },
+        {
+          "label": "Battery",
+          "value": "24V / 210Ah"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 5,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "manual-stacker-ms",
+      "name": "Manual Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "MANUAL-STACKER-MS",
+      "series": "MS",
+      "family": "Manual stackers",
+      "tagline": "1000–2000 kg · 1600–3000 mm",
+      "description": "Manual Stacker, MS. Capacity: 1000–2000 kg. Lift height: 1600–3000 mm. Adjustable forks;Lift height and fork customization available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p6-3.png"
+      ],
+      "highlights": [
+        "Adjustable forks",
+        "Lift height and fork customization available",
+        "Customization options: cage platform, V-block, solid fork, roller platform, plain platform, hand pump"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1000–2000 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "1600–3000 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 6,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "manual-double-spindle-stacker-ms-ds",
+      "name": "Manual Double Spindle Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "MANUAL-DOUBLE-SPINDLE-STACKER-MS-DS",
+      "series": "MS-DS",
+      "family": "Manual stackers",
+      "tagline": "500–1500 kg · 500–1600 mm",
+      "description": "Manual Double Spindle Stacker, MS-DS. Capacity: 500–1500 kg. Lift height: 500–1600 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p6-10.png"
+      ],
+      "highlights": [
+        "Customization options: cage platform, V-block, solid fork, roller platform, plain platform, hand pump"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "500–1500 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "500–1600 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 6,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "manual-reel-stacker-ms-reel",
+      "name": "Manual Reel Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "MANUAL-REEL-STACKER-MS-REEL",
+      "series": "MS-REEL",
+      "family": "Manual stackers",
+      "tagline": "Up to 1200 mm · Up to 1500 mm",
+      "description": "Manual Reel Stacker, MS-REEL. Reel diameter: Up to 1200 mm. Lift height: Up to 1500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p6-9.png"
+      ],
+      "highlights": [
+        "Customization options: cage platform, V-block, solid fork, roller platform, plain platform, hand pump"
+      ],
+      "specs": [
+        {
+          "label": "Reel diameter",
+          "value": "Up to 1200 mm"
+        },
+        {
+          "label": "Lift height",
+          "value": "Up to 1500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 6,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "manual-boom-stacker-ms-bs",
+      "name": "Manual Boom Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "MANUAL-BOOM-STACKER-MS-BS",
+      "series": "MS-BS",
+      "family": "Manual stackers",
+      "tagline": "Up to 1000 kg · 1600 mm",
+      "description": "Manual Boom Stacker, MS-BS. Capacity: Up to 1000 kg. Lift height: 1600 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p6-12.png"
+      ],
+      "highlights": [
+        "Customization options: cage platform, V-block, solid fork, roller platform, plain platform, hand pump"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "Up to 1000 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "1600 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 6,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "manual-hook-stacker-ms-hk",
+      "name": "Manual Hook Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "MANUAL-HOOK-STACKER-MS-HK",
+      "series": "MS-HK",
+      "family": "Manual stackers",
+      "tagline": "1000 kg · Up to 2500 mm",
+      "description": "Manual Hook Stacker, MS-HK. Capacity: 1000 kg. Lift height: Up to 2500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p6-11.png"
+      ],
+      "highlights": [
+        "Customization options: cage platform, V-block, solid fork, roller platform, plain platform, hand pump"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1000 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "Up to 2500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 6,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "manual-ss-stacker-ms-ss",
+      "name": "Manual SS Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "MANUAL-SS-STACKER-MS-SS",
+      "series": "MS-SS",
+      "family": "Manual stackers",
+      "tagline": "1000–2000 kg · 1600–3000 mm",
+      "description": "Manual SS Stacker, MS-SS. Capacity: 1000–2000 kg. Lift height: 1600–3000 mm. Material: SS304. Adjustable forks;Lift height and fork customization available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p6-1.png"
+      ],
+      "highlights": [
+        "Adjustable forks",
+        "Lift height and fork customization available",
+        "Customization options: cage platform, V-block, solid fork, roller platform, plain platform, hand pump"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1000–2000 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "1600–3000 mm"
+        },
+        {
+          "label": "Material",
+          "value": "SS304"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 6,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "winch-type-stacker-ms-w",
+      "name": "Winch Type Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "WINCH-TYPE-STACKER-MS-W",
+      "series": "MS-W",
+      "family": "Manual stackers",
+      "tagline": "Up to 500 kg · Up to 1500 mm",
+      "description": "Winch Type Stacker, MS-W. Capacity: Up to 500 kg. Lift height: Up to 1500 mm. Customization available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p6-13.png"
+      ],
+      "highlights": [
+        "Customization available",
+        "Customization options: cage platform, V-block, solid fork, roller platform, plain platform, hand pump"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "Up to 500 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "Up to 1500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 6,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "manual-ergonomic-stacker-erg-m200",
+      "name": "Manual Ergonomic Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "MANUAL-ERGONOMIC-STACKER-ERG-M200",
+      "series": "ERG-M200",
+      "family": "Ergonomic stackers",
+      "tagline": "200 kg · 1500 mm",
+      "description": "Manual Ergonomic Stacker, ERG-M200. Capacity: 200 kg. Lift height: 1500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p7-29.png"
+      ],
+      "highlights": [
+        "Attachment options: boom, V-block, double spindle, roller boom, straddle leg, counter balance"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "200 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "1500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 7,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "electric-ergonomic-stacker-erg-e150",
+      "name": "Electric Ergonomic Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "ELECTRIC-ERGONOMIC-STACKER-ERG-E150",
+      "series": "ERG-E150",
+      "family": "Ergonomic stackers",
+      "tagline": "150 kg · 1500 mm",
+      "description": "Electric Ergonomic Stacker, ERG-E150. Capacity: 150 kg. Lift height: 1500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p7-28.png"
+      ],
+      "highlights": [
+        "Attachment options: boom, V-block, double spindle, roller boom, straddle leg, counter balance"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "150 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "1500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 7,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "self-loading-stacker-erg-sls-esls",
+      "name": "Self Loading Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "SELF-LOADING-STACKER-ERG-SLS-ESLS",
+      "series": "ERG-SLS / ESLS",
+      "family": "Ergonomic stackers",
+      "tagline": "500–1000 kg · 800–1600 mm",
+      "description": "Self Loading Stacker, ERG-SLS / ESLS. Capacity: 500–1000 kg. Lift height: 800–1600 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p7-42.png"
+      ],
+      "highlights": [
+        "Attachment options: boom, V-block, double spindle, roller boom, straddle leg, counter balance"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "500–1000 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "800–1600 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 7,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "manual-platform-stacker-erg-ps0415",
+      "name": "Manual Platform Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "MANUAL-PLATFORM-STACKER-ERG-PS0415",
+      "series": "ERG-PS0415",
+      "family": "Ergonomic stackers",
+      "tagline": "400 kg · 1500 mm",
+      "description": "Manual Platform Stacker, ERG-PS0415. Capacity: 400 kg. Lift height: 1500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p7-31.png"
+      ],
+      "highlights": [
+        "Attachment options: boom, V-block, double spindle, roller boom, straddle leg, counter balance"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "400 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "1500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 7,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "electric-platform-stacker-erg-eps0415",
+      "name": "Electric Platform Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "ELECTRIC-PLATFORM-STACKER-ERG-EPS0415",
+      "series": "ERG-EPS0415",
+      "family": "Ergonomic stackers",
+      "tagline": "400 kg · 1500 mm",
+      "description": "Electric Platform Stacker, ERG-EPS0415. Capacity: 400 kg. Lift height: 1500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p7-30.png"
+      ],
+      "highlights": [
+        "Attachment options: boom, V-block, double spindle, roller boom, straddle leg, counter balance"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "400 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "1500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 7,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "semi-electric-order-picker-seop",
+      "name": "Semi Electric Order Picker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "SEMI-ELECTRIC-ORDER-PICKER-SEOP",
+      "series": "SEOP",
+      "family": "Order pickers",
+      "tagline": "200 kg · Up to 4500 mm",
+      "description": "Semi Electric Order Picker, SEOP. Capacity: 200 kg. Lift height: Up to 4500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p7-41.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "200 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "Up to 4500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 7,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "flame-proof-order-picker-flp-seop",
+      "name": "Flame Proof Order Picker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "FLAME-PROOF-ORDER-PICKER-FLP-SEOP",
+      "series": "FLP-SEOP",
+      "family": "Order pickers",
+      "tagline": "200 kg · Up to 4500 mm",
+      "description": "Flame Proof Order Picker, FLP-SEOP. Capacity: 200 kg. Lift height: Up to 4500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p7-40.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "200 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "Up to 4500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 7,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "drivable-order-picker-dop",
+      "name": "Drivable Order Picker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "DRIVABLE-ORDER-PICKER-DOP",
+      "series": "DOP",
+      "family": "Order pickers",
+      "tagline": "200–300 kg · Up to 4500 mm",
+      "description": "Drivable Order Picker, DOP. Capacity: 200–300 kg. Lift height: Up to 4500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p7-39.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "200–300 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "Up to 4500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 7,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "single-mast-semi-electric-stacker-ses-sm",
+      "name": "Single Mast Semi Electric Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "SINGLE-MAST-SEMI-ELECTRIC-STACKER-SES-SM",
+      "series": "SES-SM",
+      "family": "Electric stackers",
+      "tagline": "1000–2000 kg · 1600 mm",
+      "description": "Single Mast Semi Electric Stacker, SES-SM. Capacity: 1000–2000 kg. Lift height: 1600 mm. Mast height customization available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p8-35.png"
+      ],
+      "highlights": [
+        "Mast height customization available",
+        "Customization options: straddle leg, flame proof, fork & boom dual attachment, counter balance, AC power",
+        "Fork options: solid, extended length, wide, adjustable, hydraulic boom, curved roller bed, curved fork"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1000–2000 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "1600 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 8,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "dual-mast-semi-electric-stacker-ses-dm",
+      "name": "Dual Mast Semi Electric Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "DUAL-MAST-SEMI-ELECTRIC-STACKER-SES-DM",
+      "series": "SES-DM",
+      "family": "Electric stackers",
+      "tagline": "1000–1500 kg · 2000–3500 mm",
+      "description": "Dual Mast Semi Electric Stacker, SES-DM. Capacity: 1000–1500 kg. Lift height: 2000–3500 mm. Mast height customization available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p8-34.png"
+      ],
+      "highlights": [
+        "Mast height customization available",
+        "Customization options: straddle leg, flame proof, fork & boom dual attachment, counter balance, AC power",
+        "Fork options: solid, extended length, wide, adjustable, hydraulic boom, curved roller bed, curved fork"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1000–1500 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "2000–3500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 8,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "dual-mast-electric-stacker-es-dm",
+      "name": "Dual Mast Electric Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "DUAL-MAST-ELECTRIC-STACKER-ES-DM",
+      "series": "ES-DM",
+      "family": "Electric stackers",
+      "tagline": "1200 kg · Up to 4000 mm",
+      "description": "Dual Mast Electric Stacker, ES-DM. Capacity: 1200 kg. Lift height: Up to 4000 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p8-30.png"
+      ],
+      "highlights": [
+        "Customization options: straddle leg, flame proof, fork & boom dual attachment, counter balance, AC power",
+        "Fork options: solid, extended length, wide, adjustable, hydraulic boom, curved roller bed, curved fork"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1200 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "Up to 4000 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 8,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "triple-mast-electric-stacker-es-tm",
+      "name": "Triple Mast Electric Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "TRIPLE-MAST-ELECTRIC-STACKER-ES-TM",
+      "series": "ES-TM",
+      "family": "Electric stackers",
+      "tagline": "1500 kg · Up to 6500 mm",
+      "description": "Triple Mast Electric Stacker, ES-TM. Capacity: 1500 kg. Lift height: Up to 6500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p8-31.png"
+      ],
+      "highlights": [
+        "Customization options: straddle leg, flame proof, fork & boom dual attachment, counter balance, AC power",
+        "Fork options: solid, extended length, wide, adjustable, hydraulic boom, curved roller bed, curved fork"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1500 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "Up to 6500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 8,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "walkie-electric-stacker-wes",
+      "name": "Walkie Electric Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "WALKIE-ELECTRIC-STACKER-WES",
+      "series": "WES",
+      "family": "Electric stackers",
+      "tagline": "1500 kg · 1600–4000 mm",
+      "description": "Walkie Electric Stacker, WES. Capacity: 1500 kg. Lift height: 1600–4000 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p8-27.png"
+      ],
+      "highlights": [
+        "Customization options: straddle leg, flame proof, fork & boom dual attachment, counter balance, AC power",
+        "Fork options: solid, extended length, wide, adjustable, hydraulic boom, curved roller bed, curved fork"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1500 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "1600–4000 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 8,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "reach-stacker-rs",
+      "name": "Reach Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "REACH-STACKER-RS",
+      "series": "RS",
+      "family": "Electric stackers",
+      "tagline": "1000–2000 kg · 1000–5500 mm",
+      "description": "Reach Stacker, RS. Capacity: 1000–2000 kg. Lift height: 1000–5500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p8-29.png"
+      ],
+      "highlights": [
+        "Customization options: straddle leg, flame proof, fork & boom dual attachment, counter balance, AC power",
+        "Fork options: solid, extended length, wide, adjustable, hydraulic boom, curved roller bed, curved fork"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1000–2000 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "1000–5500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 8,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "counter-balance-stacker-cbes",
+      "name": "Counter Balance Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "COUNTER-BALANCE-STACKER-CBES",
+      "series": "CBES",
+      "family": "Electric stackers",
+      "tagline": "1000–1500 kg · 1600–4500 mm",
+      "description": "Counter Balance Stacker, CBES. Capacity: 1000–1500 kg. Lift height: 1600–4500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p8-28.png"
+      ],
+      "highlights": [
+        "Customization options: straddle leg, flame proof, fork & boom dual attachment, counter balance, AC power",
+        "Fork options: solid, extended length, wide, adjustable, hydraulic boom, curved roller bed, curved fork"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1000–1500 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "1600–4500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 8,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "3-wheel-electric-forklift-ef-3w",
+      "name": "3 Wheel Electric Forklift",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "3-WHEEL-ELECTRIC-FORKLIFT-EF-3W",
+      "series": "EF-3W",
+      "family": "Forklifts & reach trucks",
+      "tagline": "1500 kg · Up to 4500 mm",
+      "description": "3 Wheel Electric Forklift, EF-3W. Capacity: 1500 kg. Lift height: Up to 4500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p9-3.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1500 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "Up to 4500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 9,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "4-wheel-electric-forklift-ef-4w",
+      "name": "4 Wheel Electric Forklift",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "4-WHEEL-ELECTRIC-FORKLIFT-EF-4W",
+      "series": "EF-4W",
+      "family": "Forklifts & reach trucks",
+      "tagline": "2000–3500 kg · Up to 6500 mm",
+      "description": "4 Wheel Electric Forklift, EF-4W. Capacity: 2000–3500 kg. Lift height: Up to 6500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p9-4.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "2000–3500 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "Up to 6500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": true,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 9,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "articulated-forklift-afl",
+      "name": "Articulated Forklift",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "ARTICULATED-FORKLIFT-AFL",
+      "series": "AFL",
+      "family": "Forklifts & reach trucks",
+      "tagline": "2000 kg · Up to 12500 mm",
+      "description": "Articulated Forklift, AFL. Capacity: 2000 kg. Lift height: Up to 12500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p9-5.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "2000 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "Up to 12500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 9,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "seated-reach-truck-rs-st",
+      "name": "Seated Reach Truck",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "SEATED-REACH-TRUCK-RS-ST",
+      "series": "RS-ST",
+      "family": "Forklifts & reach trucks",
+      "tagline": "1500–2000 kg · 6000–12500 mm",
+      "description": "Seated Reach Truck, RS-ST. Capacity: 1500–2000 kg. Lift height: 6000–12500 mm. Full AC optional",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p9-6.png"
+      ],
+      "highlights": [
+        "Full AC optional"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1500–2000 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "6000–12500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 9,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "stand-on-reach-truck-rs-so",
+      "name": "Stand-On Reach Truck",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "STAND-ON-REACH-TRUCK-RS-SO",
+      "series": "RS-SO",
+      "family": "Forklifts & reach trucks",
+      "tagline": "1500–2000 kg · 6000–12500 mm",
+      "description": "Stand-On Reach Truck, RS-SO. Capacity: 1500–2000 kg. Lift height: 6000–12500 mm. Full AC optional",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p9-2.png"
+      ],
+      "highlights": [
+        "Full AC optional"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1500–2000 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "6000–12500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 9,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "man-up-3way-vna-stacker-vna-mu",
+      "name": "Man-Up 3Way VNA Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "MAN-UP-3WAY-VNA-STACKER-VNA-MU",
+      "series": "VNA-MU",
+      "family": "Forklifts & reach trucks",
+      "tagline": "1600 kg · Up to 10500 mm",
+      "description": "Man-Up 3Way VNA Stacker, VNA-MU. Capacity: 1600 kg. Lift height: Up to 10500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p9-8.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1600 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "Up to 10500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 9,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "man-down-3way-vna-stacker-vna-md",
+      "name": "Man-Down 3Way VNA Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "MAN-DOWN-3WAY-VNA-STACKER-VNA-MD",
+      "series": "VNA-MD",
+      "family": "Forklifts & reach trucks",
+      "tagline": "1600 kg · Up to 10500 mm",
+      "description": "Man-Down 3Way VNA Stacker, VNA-MD. Capacity: 1600 kg. Lift height: Up to 10500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p9-7.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1600 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "Up to 10500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 9,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "high-lift-order-picker-hop",
+      "name": "High Lift Order Picker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "HIGH-LIFT-ORDER-PICKER-HOP",
+      "series": "HOP",
+      "family": "Forklifts & reach trucks",
+      "tagline": "1500 kg · Up to 10500 mm",
+      "description": "High Lift Order Picker, HOP. Capacity: 1500 kg. Lift height: Up to 10500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p9-9.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1500 kg"
+        },
+        {
+          "label": "Lift height",
+          "value": "Up to 10500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 9,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "mechanical-edge-dock-leveler-edl",
+      "name": "Mechanical Edge Dock Leveler",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "MECHANICAL-EDGE-DOCK-LEVELER-EDL",
+      "series": "EDL",
+      "family": "Loading bay solutions",
+      "tagline": "6000 kg",
+      "description": "Mechanical Edge Dock Leveler, EDL. Capacity: 6000 kg.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p10-2.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "6000 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 10,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "hydraulic-edge-dock-leveler-edl-h",
+      "name": "Hydraulic Edge Dock Leveler",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "HYDRAULIC-EDGE-DOCK-LEVELER-EDL-H",
+      "series": "EDL-H",
+      "family": "Loading bay solutions",
+      "tagline": "6000 kg",
+      "description": "Hydraulic Edge Dock Leveler, EDL-H. Capacity: 6000 kg.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p10-7.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "6000 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 10,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "hydraulic-dock-leveler-hdl",
+      "name": "Hydraulic Dock Leveler",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "HYDRAULIC-DOCK-LEVELER-HDL",
+      "series": "HDL",
+      "family": "Loading bay solutions",
+      "tagline": "6000–12000 kg",
+      "description": "Hydraulic Dock Leveler, HDL. Capacity: 6000–12000 kg. Without-pit option available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p10-4.png"
+      ],
+      "highlights": [
+        "Without-pit option available"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "6000–12000 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 10,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "mobile-ramp-mramp",
+      "name": "Mobile Ramp",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "MOBILE-RAMP-MRAMP",
+      "series": "MRAMP",
+      "family": "Loading bay solutions",
+      "tagline": "6000–12000 kg",
+      "description": "Mobile Ramp, MRAMP. Capacity: 6000–12000 kg.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p10-8.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "6000–12000 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 10,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "low-built-scissor-lift-lb-sl",
+      "name": "Low-Built Scissor Lift",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "LOW-BUILT-SCISSOR-LIFT-LB-SL",
+      "series": "LB-SL",
+      "family": "Loading bay solutions",
+      "tagline": "1500–3000 kg",
+      "description": "Low-Built Scissor Lift, LB-SL. Capacity: 1500–3000 kg.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p10-10.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1500–3000 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 10,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "zero-level-scissor-lift-zl-sl",
+      "name": "Zero Level Scissor Lift",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "ZERO-LEVEL-SCISSOR-LIFT-ZL-SL",
+      "series": "ZL-SL",
+      "family": "Loading bay solutions",
+      "tagline": "Up to 3000 kg",
+      "description": "Zero Level Scissor Lift, ZL-SL. Capacity: Up to 3000 kg.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p10-6.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "Up to 3000 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 10,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "pit-mounted-scissor-lift-de-sl",
+      "name": "Pit-Mounted Scissor Lift",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "PIT-MOUNTED-SCISSOR-LIFT-DE-SL",
+      "series": "DE-SL",
+      "family": "Loading bay solutions",
+      "tagline": "1500–15000 kg",
+      "description": "Pit-Mounted Scissor Lift, DE-SL. Capacity: 1500–15000 kg.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p10-5.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1500–15000 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 10,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "floor-mounted-scissor-lift-de-fsl",
+      "name": "Floor-Mounted Scissor Lift",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "FLOOR-MOUNTED-SCISSOR-LIFT-DE-FSL",
+      "series": "DE-FSL",
+      "family": "Loading bay solutions",
+      "tagline": "1500–15000 kg",
+      "description": "Floor-Mounted Scissor Lift, DE-FSL. Capacity: 1500–15000 kg.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p10-9.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1500–15000 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 10,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "mobile-dock-leveler-mdl",
+      "name": "Mobile Dock Leveler",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "MOBILE-DOCK-LEVELER-MDL",
+      "series": "MDL",
+      "family": "Loading bay solutions",
+      "tagline": "Up to 3000 kg",
+      "description": "Mobile Dock Leveler, MDL. Capacity: Up to 3000 kg.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p10-3.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "Up to 3000 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 10,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "single-mast-goods-lift-sm-gl",
+      "name": "Single Mast Goods Lift",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "SINGLE-MAST-GOODS-LIFT-SM-GL",
+      "series": "SM-GL",
+      "family": "Goods lifts",
+      "tagline": "Up to 1500 kg · Up to 1500 × 1400 mm",
+      "description": "Single Mast Goods Lift, SM-GL. Capacity: Up to 1500 kg. Platform size: Up to 1500 × 1400 mm. Self-supporting structure option available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p11-6.png"
+      ],
+      "highlights": [
+        "Self-supporting structure option available",
+        "Door options: collapsible, accordion, swing, garden",
+        "Platform options: open, railing, enclosed mesh cabin, roller bed",
+        "Safety options: door interlock, emergency stop, limit switch, overload protection, hose burst valve, flame proof"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "Up to 1500 kg"
+        },
+        {
+          "label": "Platform size",
+          "value": "Up to 1500 × 1400 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 11,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "dual-mast-goods-lift-dm-gl",
+      "name": "Dual Mast Goods Lift",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "DUAL-MAST-GOODS-LIFT-DM-GL",
+      "series": "DM-GL",
+      "family": "Goods lifts",
+      "tagline": "1000–5000 kg · Up to 4500 × 3000 mm",
+      "description": "Dual Mast Goods Lift, DM-GL. Capacity: 1000–5000 kg. Platform size: Up to 4500 × 3000 mm. Modular self-supporting structure option available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p11-3.png"
+      ],
+      "highlights": [
+        "Modular self-supporting structure option available",
+        "Door options: collapsible, accordion, swing, garden",
+        "Platform options: open, railing, enclosed mesh cabin, roller bed",
+        "Safety options: door interlock, emergency stop, limit switch, overload protection, hose burst valve, flame proof"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1000–5000 kg"
+        },
+        {
+          "label": "Platform size",
+          "value": "Up to 4500 × 3000 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 11,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "vertical-reciprocating-conveyor-vrc",
+      "name": "Vertical Reciprocating Conveyor",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "VERTICAL-RECIPROCATING-CONVEYOR-VRC",
+      "series": "VRC",
+      "family": "Goods lifts",
+      "tagline": "1000–3000 kg · Up to 10000 mm",
+      "description": "Vertical Reciprocating Conveyor, VRC. Capacity: 1000–3000 kg. Vertical reach: Up to 10000 mm. Speed can be customized",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p11-8.png"
+      ],
+      "highlights": [
+        "Speed can be customized",
+        "Door options: collapsible, accordion, swing, garden",
+        "Platform options: open, railing, enclosed mesh cabin, roller bed",
+        "Safety options: door interlock, emergency stop, limit switch, overload protection, hose burst valve, flame proof"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "1000–3000 kg"
+        },
+        {
+          "label": "Vertical reach",
+          "value": "Up to 10000 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 11,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "drum-trolley-dt-3w",
+      "name": "Drum Trolley",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "DRUM-TROLLEY-DT-3W",
+      "series": "DT-3W",
+      "family": "Drum handling",
+      "tagline": "400 kg",
+      "description": "Drum Trolley, DT-3W. Capacity: 400 kg. Polymer wheel option available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p12-7.png"
+      ],
+      "highlights": [
+        "Polymer wheel option available"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "400 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 12,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "hydraulic-drum-trolley-dt-h",
+      "name": "Hydraulic Drum Trolley",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "HYDRAULIC-DRUM-TROLLEY-DT-H",
+      "series": "DT-H",
+      "family": "Drum handling",
+      "tagline": "400 kg",
+      "description": "Hydraulic Drum Trolley, DT-H. Capacity: 400 kg.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p12-2.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "400 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 12,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "parrot-beak-drum-trolley-dt-pb",
+      "name": "Parrot Beak Drum Trolley",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "PARROT-BEAK-DRUM-TROLLEY-DT-PB",
+      "series": "DT-PB",
+      "family": "Drum handling",
+      "tagline": "400 kg",
+      "description": "Parrot Beak Drum Trolley, DT-PB. Capacity: 400 kg.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p12-5.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "400 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 12,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "wrap-around-drum-trolley-dt",
+      "name": "Wrap Around Drum Trolley",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "WRAP-AROUND-DRUM-TROLLEY-DT",
+      "series": "DT",
+      "family": "Drum handling",
+      "tagline": "400 kg",
+      "description": "Wrap Around Drum Trolley, DT. Capacity: 400 kg.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p12-8.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "400 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 12,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "hydraulic-drum-stacker-with-side-movement-dt-dp-fl",
+      "name": "Hydraulic Drum Stacker with Side Movement",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "HYDRAULIC-DRUM-STACKER-WITH-SIDE-MOVEMENT-DT-DP-FL",
+      "series": "DT-DP-FL",
+      "family": "Drum handling",
+      "tagline": "380 kg · 600 mm",
+      "description": "Hydraulic Drum Stacker with Side Movement, DT-DP-FL. Capacity: 380 kg. Lifting height: 600 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p12-9.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "380 kg"
+        },
+        {
+          "label": "Lifting height",
+          "value": "600 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 12,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "drum-palletizer-dt-hdp",
+      "name": "Drum Palletizer",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "DRUM-PALLETIZER-DT-HDP",
+      "series": "DT-HDP",
+      "family": "Drum handling",
+      "tagline": "360 kg",
+      "description": "Drum Palletizer, DT-HDP. Capacity: 360 kg. Adjustable leg option available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p12-3.png"
+      ],
+      "highlights": [
+        "Adjustable leg option available"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "360 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 12,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "parrot-beak-attachment-single-drum-fa-pb1",
+      "name": "Parrot Beak Attachment – Single Drum",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "PARROT-BEAK-ATTACHMENT-SINGLE-DRUM-FA-PB1",
+      "series": "FA-PB1",
+      "family": "Drum handling",
+      "tagline": "360 kg",
+      "description": "Parrot Beak Attachment – Single Drum, FA-PB1. Capacity: 360 kg. Double beak option available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p12-10.png"
+      ],
+      "highlights": [
+        "Double beak option available"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "360 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 12,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "parrot-beak-attachment-two-drums-fa-pb2",
+      "name": "Parrot Beak Attachment – Two Drums",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "PARROT-BEAK-ATTACHMENT-TWO-DRUMS-FA-PB2",
+      "series": "FA-PB2",
+      "family": "Drum handling",
+      "tagline": "360 × 2 kg",
+      "description": "Parrot Beak Attachment – Two Drums, FA-PB2. Capacity: 360 × 2 kg. Double beak option available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p12-12.png"
+      ],
+      "highlights": [
+        "Double beak option available"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "360 × 2 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 12,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "wrap-around-tilter-attachment-fa-wa",
+      "name": "Wrap Around Tilter Attachment",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "WRAP-AROUND-TILTER-ATTACHMENT-FA-WA",
+      "series": "FA-WA",
+      "family": "Drum handling",
+      "tagline": "300 kg",
+      "description": "Wrap Around Tilter Attachment, FA-WA. Capacity: 300 kg.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p12-1.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "300 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 12,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "manual-drum-stacker-tilter-d-ht",
+      "name": "Manual Drum Stacker Tilter",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "MANUAL-DRUM-STACKER-TILTER-D-HT",
+      "series": "D-HT",
+      "family": "Drum stackers",
+      "tagline": "450 kg · 1450 mm",
+      "description": "Manual Drum Stacker Tilter, D-HT. Capacity: 450 kg. Lifting height: 1450 mm. Chain tilting option available;Customization available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p13-32.png"
+      ],
+      "highlights": [
+        "Chain tilting option available",
+        "Customization available"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "450 kg"
+        },
+        {
+          "label": "Lifting height",
+          "value": "1450 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 13,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "parrot-beak-manual-drum-stacker-d-hs",
+      "name": "Parrot Beak Manual Drum Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "PARROT-BEAK-MANUAL-DRUM-STACKER-D-HS",
+      "series": "D-HS",
+      "family": "Drum stackers",
+      "tagline": "400 kg · 1500 mm",
+      "description": "Parrot Beak Manual Drum Stacker, D-HS. Capacity: 400 kg. Lifting height: 1500 mm. Customization available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p13-25.png"
+      ],
+      "highlights": [
+        "Customization available"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "400 kg"
+        },
+        {
+          "label": "Lifting height",
+          "value": "1500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 13,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "semi-electric-drum-stacker-tilter-d-ses-t",
+      "name": "Semi Electric Drum Stacker Tilter",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "SEMI-ELECTRIC-DRUM-STACKER-TILTER-D-SES-T",
+      "series": "D-SES-T",
+      "family": "Drum stackers",
+      "tagline": "520 kg · 1500–2300 mm",
+      "description": "Semi Electric Drum Stacker Tilter, D-SES-T. Capacity: 520 kg. Lifting height: 1500–2300 mm. Customization available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p13-29.png"
+      ],
+      "highlights": [
+        "Customization available"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "520 kg"
+        },
+        {
+          "label": "Lifting height",
+          "value": "1500–2300 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 13,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "semi-electric-drum-stacker-d-ses",
+      "name": "Semi Electric Drum Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "SEMI-ELECTRIC-DRUM-STACKER-D-SES",
+      "series": "D-SES",
+      "family": "Drum stackers",
+      "tagline": "520 kg · 1500–2300 mm",
+      "description": "Semi Electric Drum Stacker, D-SES. Capacity: 520 kg. Lifting height: 1500–2300 mm. Customization available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p13-26.png"
+      ],
+      "highlights": [
+        "Customization available"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "520 kg"
+        },
+        {
+          "label": "Lifting height",
+          "value": "1500–2300 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 13,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "semi-electric-drum-racker-d-ses-dr",
+      "name": "Semi Electric Drum Racker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "SEMI-ELECTRIC-DRUM-RACKER-D-SES-DR",
+      "series": "D-SES-DR",
+      "family": "Drum stackers",
+      "tagline": "350 kg · 2300 mm",
+      "description": "Semi Electric Drum Racker, D-SES-DR. Capacity: 350 kg. Lifting height: 2300 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p13-23.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "350 kg"
+        },
+        {
+          "label": "Lifting height",
+          "value": "2300 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 13,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "fully-electric-drum-stacker-d-es",
+      "name": "Fully Electric Drum Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "FULLY-ELECTRIC-DRUM-STACKER-D-ES",
+      "series": "D-ES",
+      "family": "Drum stackers",
+      "tagline": "600 kg · 2400 mm",
+      "description": "Fully Electric Drum Stacker, D-ES. Capacity: 600 kg. Lifting height: 2400 mm. Customization available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p13-28.png"
+      ],
+      "highlights": [
+        "Customization available"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "600 kg"
+        },
+        {
+          "label": "Lifting height",
+          "value": "2400 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 13,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "counter-balance-electric-drum-stacker-d-cbes",
+      "name": "Counter Balance Electric Drum Stacker",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "COUNTER-BALANCE-ELECTRIC-DRUM-STACKER-D-CBES",
+      "series": "D-CBES",
+      "family": "Drum stackers",
+      "tagline": "400 kg · Up to 4500 mm",
+      "description": "Counter Balance Electric Drum Stacker, D-CBES. Capacity: 400 kg. Lifting height: Up to 4500 mm. Customization available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p13-24.png"
+      ],
+      "highlights": [
+        "Customization available"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "400 kg"
+        },
+        {
+          "label": "Lifting height",
+          "value": "Up to 4500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 13,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "electric-drum-grabber-stacker-tilter-d-gt",
+      "name": "Electric Drum Grabber Stacker Tilter",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "ELECTRIC-DRUM-GRABBER-STACKER-TILTER-D-GT",
+      "series": "D-GT",
+      "family": "Drum stackers",
+      "tagline": "600 kg · 2400 mm",
+      "description": "Electric Drum Grabber Stacker Tilter, D-GT. Capacity: 600 kg. Lifting height: 2400 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p13-31.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "600 kg"
+        },
+        {
+          "label": "Lifting height",
+          "value": "2400 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 13,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "manual-scissor-lift-table-slt",
+      "name": "Manual Scissor Lift Table",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "MANUAL-SCISSOR-LIFT-TABLE-SLT",
+      "series": "SLT",
+      "family": "Scissor lift tables",
+      "tagline": "150–1500 kg · Up to 2100 mm",
+      "description": "Manual Scissor Lift Table, SLT. Capacity: 150–1500 kg. Maximum height: Up to 2100 mm. Single, double and triple scissor configurations;Customization available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p14-4.png",
+        "/images/brochure/p14-5.png",
+        "/images/brochure/p14-3.png"
+      ],
+      "highlights": [
+        "Single, double and triple scissor configurations",
+        "Customization available",
+        "Options: railing, roller bed, bellow cover, hand pump, curved bed, ball top, rotating roller, SS304"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "150–1500 kg"
+        },
+        {
+          "label": "Maximum height",
+          "value": "Up to 2100 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 14,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "electric-scissor-lift-table-eslt",
+      "name": "Electric Scissor Lift Table",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "ELECTRIC-SCISSOR-LIFT-TABLE-ESLT",
+      "series": "ESLT",
+      "family": "Scissor lift tables",
+      "tagline": "350–1500 kg · Up to 2100 mm",
+      "description": "Electric Scissor Lift Table, ESLT. Capacity: 350–1500 kg. Maximum height: Up to 2100 mm. Single and double scissor configurations;Customization available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p14-2.png",
+        "/images/brochure/p14-8.png"
+      ],
+      "highlights": [
+        "Single and double scissor configurations",
+        "Customization available",
+        "Options: railing, roller bed, bellow cover, hand pump, curved bed, ball top, rotating roller, SS304"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "350–1500 kg"
+        },
+        {
+          "label": "Maximum height",
+          "value": "Up to 2100 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 14,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "drivable-electric-scissor-lift-table-eslt-pd",
+      "name": "Drivable Electric Scissor Lift Table",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "DRIVABLE-ELECTRIC-SCISSOR-LIFT-TABLE-ESLT-PD",
+      "series": "ESLT-PD",
+      "family": "Scissor lift tables",
+      "tagline": "500–1500 kg · Up to 2100 mm",
+      "description": "Drivable Electric Scissor Lift Table, ESLT-PD. Capacity: 500–1500 kg. Maximum height: Up to 2100 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p14-6.png"
+      ],
+      "highlights": [
+        "Options: railing, roller bed, bellow cover, hand pump, curved bed, ball top, rotating roller, SS304"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "500–1500 kg"
+        },
+        {
+          "label": "Maximum height",
+          "value": "Up to 2100 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 14,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "stainless-steel-scissor-lift-table-ss-slt",
+      "name": "Stainless Steel Scissor Lift Table",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "STAINLESS-STEEL-SCISSOR-LIFT-TABLE-SS-SLT",
+      "series": "SS-SLT",
+      "family": "Scissor lift tables",
+      "tagline": "Up to 1000 kg · Up to 1500 mm",
+      "description": "Stainless Steel Scissor Lift Table, SS-SLT. Capacity: Up to 1000 kg. Maximum height: Up to 1500 mm.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p14-7.png"
+      ],
+      "highlights": [
+        "Options: railing, roller bed, bellow cover, hand pump, curved bed, ball top, rotating roller, SS304"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "Up to 1000 kg"
+        },
+        {
+          "label": "Maximum height",
+          "value": "Up to 1500 mm"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 14,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "skates-ae-sk",
+      "name": "Skates",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "SKATES-AE-SK",
+      "series": "AE-SK",
+      "family": "Auxiliary equipment",
+      "tagline": "4000–64000 kg",
+      "description": "Skates, AE-SK. Capacity: 4000–64000 kg.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p15-2.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "4000–64000 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 15,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "toe-jacks-ae-tj",
+      "name": "Toe Jacks",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "TOE-JACKS-AE-TJ",
+      "series": "AE-TJ",
+      "family": "Auxiliary equipment",
+      "tagline": "5000–25000 kg",
+      "description": "Toe Jacks, AE-TJ. Capacity: 5000–25000 kg.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p15-1.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "5000–25000 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 15,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "fork-extension-fa-ex",
+      "name": "Fork Extension",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "FORK-EXTENSION-FA-EX",
+      "series": "FA-EX",
+      "family": "Auxiliary equipment",
+      "tagline": "Sold in pairs only",
+      "description": "Fork Extension, FA-EX. Supply: Sold in pairs only.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p15-8.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Supply",
+          "value": "Sold in pairs only"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 15,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "fork-hook-attachment-fa-hook",
+      "name": "Fork Hook Attachment",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "FORK-HOOK-ATTACHMENT-FA-HOOK",
+      "series": "FA-HOOK",
+      "family": "Auxiliary equipment",
+      "tagline": "2500 kg",
+      "description": "Fork Hook Attachment, FA-HOOK. Capacity: 2500 kg.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p15-4.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "2500 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 15,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "crane-hook-attachment-fa-jc",
+      "name": "Crane Hook Attachment",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "CRANE-HOOK-ATTACHMENT-FA-JC",
+      "series": "FA-JC",
+      "family": "Auxiliary equipment",
+      "tagline": "2500 kg",
+      "description": "Crane Hook Attachment, FA-JC. Capacity: 2500 kg.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p15-3.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "2500 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 15,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "crane-cage-attachment-fa-c-cage",
+      "name": "Crane Cage Attachment",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "CRANE-CAGE-ATTACHMENT-FA-C-CAGE",
+      "series": "FA-C-CAGE",
+      "family": "Auxiliary equipment",
+      "tagline": "300 kg",
+      "description": "Crane Cage Attachment, FA-C-CAGE. Capacity: 300 kg.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p15-7.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "300 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 15,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "cage-attachment-fa-cage",
+      "name": "Cage Attachment",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "CAGE-ATTACHMENT-FA-CAGE",
+      "series": "FA-CAGE",
+      "family": "Auxiliary equipment",
+      "tagline": "300 kg",
+      "description": "Cage Attachment, FA-CAGE. Capacity: 300 kg.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p15-6.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "300 kg"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 15,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "solid-non-marking-tyres-tyre",
+      "name": "Solid & Non-Marking Tyres",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "SOLID-NON-MARKING-TYRES-TYRE",
+      "series": "TYRE",
+      "family": "Auxiliary equipment",
+      "tagline": "TYRE",
+      "description": "Solid & Non-Marking Tyres, TYRE. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p15-10.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 15,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "battery-strapping-tool-elp-bst",
+      "name": "Battery Strapping Tool",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "BATTERY-STRAPPING-TOOL-ELP-BST",
+      "series": "ELP-BST",
+      "family": "Auxiliary equipment",
+      "tagline": "ELP-BST",
+      "description": "Battery Strapping Tool, ELP-BST. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p15-5.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 15,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "nylon-pu-wheels-wheel",
+      "name": "Nylon & PU Wheels",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "NYLON-PU-WHEELS-WHEEL",
+      "series": "WHEEL",
+      "family": "Auxiliary equipment",
+      "tagline": "WHEEL",
+      "description": "Nylon & PU Wheels, WHEEL. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p15-9.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 15,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "platform-trolley-pht",
+      "name": "Platform Trolley",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "PLATFORM-TROLLEY-PHT",
+      "series": "PHT",
+      "family": "Trolleys",
+      "tagline": "PHT",
+      "description": "Platform Trolley, PHT. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p16-7.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 16,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "electric-platform-trolley-epht",
+      "name": "Electric Platform Trolley",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "ELECTRIC-PLATFORM-TROLLEY-EPHT",
+      "series": "EPHT",
+      "family": "Trolleys",
+      "tagline": "EPHT",
+      "description": "Electric Platform Trolley, EPHT. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p16-12.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 16,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "cage-trolley-ct",
+      "name": "Cage Trolley",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "CAGE-TROLLEY-CT",
+      "series": "CT",
+      "family": "Trolleys",
+      "tagline": "CT",
+      "description": "Cage Trolley, CT. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p16-8.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 16,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "battery-changing-trolley-bct",
+      "name": "Battery Changing Trolley",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "BATTERY-CHANGING-TROLLEY-BCT",
+      "series": "BCT",
+      "family": "Trolleys",
+      "tagline": "BCT",
+      "description": "Battery Changing Trolley, BCT. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p16-13.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 16,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "battery-platform-trolley-bpt",
+      "name": "Battery Platform Trolley",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "BATTERY-PLATFORM-TROLLEY-BPT",
+      "series": "BPT",
+      "family": "Trolleys",
+      "tagline": "BPT",
+      "description": "Battery Platform Trolley, BPT. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p16-2.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 16,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "self-loading-cart-epht-sl30",
+      "name": "Self Loading Cart",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "SELF-LOADING-CART-EPHT-SL30",
+      "series": "EPHT-SL30",
+      "family": "Trolleys",
+      "tagline": "EPHT-SL30",
+      "description": "Self Loading Cart, EPHT-SL30. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p16-1.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 16,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "electric-tugger-tg",
+      "name": "Electric Tugger",
+      "brand": "Gana Shakti",
+      "categorySlug": "material-handling",
+      "sku": "ELECTRIC-TUGGER-TG",
+      "series": "TG",
+      "family": "Trolleys",
+      "tagline": "TG",
+      "description": "Electric Tugger, TG. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p16-0.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 16,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "wet-dry-vacuum-cleaner-cfc-vc",
+      "name": "Wet & Dry Vacuum Cleaner",
+      "brand": "Gana Shakti",
+      "categorySlug": "commercial-floor-cleaning",
+      "sku": "WET-DRY-VACUUM-CLEANER-CFC-VC",
+      "series": "CFC-VC",
+      "family": "Floor cleaning",
+      "tagline": "CFC-VC",
+      "description": "Wet & Dry Vacuum Cleaner, CFC-VC. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p17-8.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 17,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "ride-on-scrubber-dryer-d7-cfc-sd-d7",
+      "name": "Ride On Scrubber Dryer D7",
+      "brand": "Gana Shakti",
+      "categorySlug": "commercial-floor-cleaning",
+      "sku": "RIDE-ON-SCRUBBER-DRYER-D7-CFC-SD-D7",
+      "series": "CFC-SD-D7",
+      "family": "Floor cleaning",
+      "tagline": "CFC-SD-D7",
+      "description": "Ride On Scrubber Dryer D7, CFC-SD-D7. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p17-3.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": true,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 17,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "walk-behind-scrubber-dryer-cfc-sd-17ac-20-ac-dc",
+      "name": "Walk Behind Scrubber Dryer",
+      "brand": "Gana Shakti",
+      "categorySlug": "commercial-floor-cleaning",
+      "sku": "WALK-BEHIND-SCRUBBER-DRYER-CFC-SD-17AC-20-AC-DC",
+      "series": "CFC-SD-17AC / 20 AC/DC",
+      "family": "Floor cleaning",
+      "tagline": "CFC-SD-17AC / 20 AC/DC",
+      "description": "Walk Behind Scrubber Dryer, CFC-SD-17AC / 20 AC/DC. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p17-4.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 17,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "ride-on-scrubber-dryer-d8-d8pro-cfc-sd-d8-d8pro",
+      "name": "Ride On Scrubber Dryer D8 / D8PRO",
+      "brand": "Gana Shakti",
+      "categorySlug": "commercial-floor-cleaning",
+      "sku": "RIDE-ON-SCRUBBER-DRYER-D8-D8PRO-CFC-SD-D8-D8PRO",
+      "series": "CFC-SD-D8 / D8PRO",
+      "family": "Floor cleaning",
+      "tagline": "CFC-SD-D8 / D8PRO",
+      "description": "Ride On Scrubber Dryer D8 / D8PRO, CFC-SD-D8 / D8PRO. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p17-1.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 17,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "ride-on-scrubber-dryer-d9-cfc-sd-d9",
+      "name": "Ride On Scrubber Dryer D9",
+      "brand": "Gana Shakti",
+      "categorySlug": "commercial-floor-cleaning",
+      "sku": "RIDE-ON-SCRUBBER-DRYER-D9-CFC-SD-D9",
+      "series": "CFC-SD-D9",
+      "family": "Floor cleaning",
+      "tagline": "CFC-SD-D9",
+      "description": "Ride On Scrubber Dryer D9, CFC-SD-D9. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p17-2.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 17,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "ride-on-sweeper-battery-c200-cfc-sw-c200",
+      "name": "Ride On Sweeper – Battery C200",
+      "brand": "Gana Shakti",
+      "categorySlug": "commercial-floor-cleaning",
+      "sku": "RIDE-ON-SWEEPER-BATTERY-C200-CFC-SW-C200",
+      "series": "CFC-SW-C200",
+      "family": "Floor cleaning",
+      "tagline": "CFC-SW-C200",
+      "description": "Ride On Sweeper – Battery C200, CFC-SW-C200. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p17-7.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 17,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "ride-on-sweeper-battery-e800-cfc-sw-e800",
+      "name": "Ride On Sweeper – Battery E800",
+      "brand": "Gana Shakti",
+      "categorySlug": "commercial-floor-cleaning",
+      "sku": "RIDE-ON-SWEEPER-BATTERY-E800-CFC-SW-E800",
+      "series": "CFC-SW-E800",
+      "family": "Floor cleaning",
+      "tagline": "CFC-SW-E800",
+      "description": "Ride On Sweeper – Battery E800, CFC-SW-E800. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p17-6.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 17,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "diesel-ride-on-sweeper-cfc-ds",
+      "name": "Diesel Ride On Sweeper",
+      "brand": "Gana Shakti",
+      "categorySlug": "commercial-floor-cleaning",
+      "sku": "DIESEL-RIDE-ON-SWEEPER-CFC-DS",
+      "series": "CFC-DS",
+      "family": "Floor cleaning",
+      "tagline": "CFC-DS",
+      "description": "Diesel Ride On Sweeper, CFC-DS. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p17-11.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 17,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "tractor-attachment-cfc-tas",
+      "name": "Tractor Attachment",
+      "brand": "Gana Shakti",
+      "categorySlug": "commercial-floor-cleaning",
+      "sku": "TRACTOR-ATTACHMENT-CFC-TAS",
+      "series": "CFC-TAS",
+      "family": "Floor cleaning",
+      "tagline": "CFC-TAS",
+      "description": "Tractor Attachment, CFC-TAS. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p17-10.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 17,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "push-around-mini-scissor-lift-ewp-sl-m",
+      "name": "Push-Around Mini Scissor Lift",
+      "brand": "Gana Shakti",
+      "categorySlug": "elevated-work-platform",
+      "sku": "PUSH-AROUND-MINI-SCISSOR-LIFT-EWP-SL-M",
+      "series": "EWP-SL-M",
+      "family": "Elevated work platforms",
+      "tagline": "240 kg · 3–3.9 m",
+      "description": "Push-Around Mini Scissor Lift, EWP-SL-M. Capacity: 240 kg. Working height: 3–3.9 m.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p18-2.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "240 kg"
+        },
+        {
+          "label": "Working height",
+          "value": "3–3.9 m"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 18,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "push-around-scissor-lift-ewp-sl-m",
+      "name": "Push-Around Scissor Lift",
+      "brand": "Gana Shakti",
+      "categorySlug": "elevated-work-platform",
+      "sku": "PUSH-AROUND-SCISSOR-LIFT-EWP-SL-M",
+      "series": "EWP-SL-M",
+      "family": "Elevated work platforms",
+      "tagline": "500 kg · 6–16 m",
+      "description": "Push-Around Scissor Lift, EWP-SL-M. Capacity: 500 kg. Working height: 6–16 m.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p18-4.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "500 kg"
+        },
+        {
+          "label": "Working height",
+          "value": "6–16 m"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 18,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "drivable-scissor-lift-ewp-dsl",
+      "name": "Drivable Scissor Lift",
+      "brand": "Gana Shakti",
+      "categorySlug": "elevated-work-platform",
+      "sku": "DRIVABLE-SCISSOR-LIFT-EWP-DSL",
+      "series": "EWP-DSL",
+      "family": "Elevated work platforms",
+      "tagline": "250–300 kg · 3–16 m",
+      "description": "Drivable Scissor Lift, EWP-DSL. Capacity: 250–300 kg. Working height: 3–16 m.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p18-3.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "250–300 kg"
+        },
+        {
+          "label": "Working height",
+          "value": "3–16 m"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": true,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 18,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "flame-proof-scissor-lift-ewp-flp",
+      "name": "Flame Proof Scissor Lift",
+      "brand": "Gana Shakti",
+      "categorySlug": "elevated-work-platform",
+      "sku": "FLAME-PROOF-SCISSOR-LIFT-EWP-FLP",
+      "series": "EWP-FLP",
+      "family": "Elevated work platforms",
+      "tagline": "EWP-FLP",
+      "description": "Flame Proof Scissor Lift, EWP-FLP. ",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p18-8.png"
+      ],
+      "highlights": [],
+      "specs": [],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 18,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "push-around-single-mast-aerial-work-platform-awp-sm",
+      "name": "Push-Around Single Mast Aerial Work Platform",
+      "brand": "Gana Shakti",
+      "categorySlug": "elevated-work-platform",
+      "sku": "PUSH-AROUND-SINGLE-MAST-AERIAL-WORK-PLATFORM-AWP-SM",
+      "series": "AWP-SM",
+      "family": "Elevated work platforms",
+      "tagline": "130 kg · 6–10 m",
+      "description": "Push-Around Single Mast Aerial Work Platform, AWP-SM. Capacity: 130 kg. Working height: 6–10 m.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p18-5.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "130 kg"
+        },
+        {
+          "label": "Working height",
+          "value": "6–10 m"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 18,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "push-around-double-mast-aerial-work-platform-awp-dm",
+      "name": "Push-Around Double Mast Aerial Work Platform",
+      "brand": "Gana Shakti",
+      "categorySlug": "elevated-work-platform",
+      "sku": "PUSH-AROUND-DOUBLE-MAST-AERIAL-WORK-PLATFORM-AWP-DM",
+      "series": "AWP-DM",
+      "family": "Elevated work platforms",
+      "tagline": "250 kg · 6–14 m",
+      "description": "Push-Around Double Mast Aerial Work Platform, AWP-DM. Capacity: 250 kg. Working height: 6–14 m.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p18-0.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "250 kg"
+        },
+        {
+          "label": "Working height",
+          "value": "6–14 m"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 18,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "push-around-multi-mast-aerial-work-platform-awp-mm",
+      "name": "Push-Around Multi Mast Aerial Work Platform",
+      "brand": "Gana Shakti",
+      "categorySlug": "elevated-work-platform",
+      "sku": "PUSH-AROUND-MULTI-MAST-AERIAL-WORK-PLATFORM-AWP-MM",
+      "series": "AWP-MM",
+      "family": "Elevated work platforms",
+      "tagline": "300 kg · 18 m",
+      "description": "Push-Around Multi Mast Aerial Work Platform, AWP-MM. Capacity: 300 kg. Working height: 18 m.",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p18-6.png"
+      ],
+      "highlights": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "300 kg"
+        },
+        {
+          "label": "Working height",
+          "value": "18 m"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 18,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    },
+    {
+      "slug": "drivable-aerial-work-platform-dawp",
+      "name": "Drivable Aerial Work Platform",
+      "brand": "Gana Shakti",
+      "categorySlug": "elevated-work-platform",
+      "sku": "DRIVABLE-AERIAL-WORK-PLATFORM-DAWP",
+      "series": "DAWP",
+      "family": "Elevated work platforms",
+      "tagline": "200 kg · 7.5–9 m",
+      "description": "Drivable Aerial Work Platform, DAWP. Capacity: 200 kg. Working height: 7.5–9 m. Flame proof versions available",
+      "price": null,
+      "compareAt": null,
+      "stock": null,
+      "leadTime": null,
+      "warranty": null,
+      "images": [
+        "/images/brochure/p18-7.png"
+      ],
+      "highlights": [
+        "Flame proof versions available"
+      ],
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "200 kg"
+        },
+        {
+          "label": "Working height",
+          "value": "7.5–9 m"
+        }
+      ],
+      "badges": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "featured": false,
+      "bestSeller": false,
+      "published": true,
+      "sourcePage": 18,
+      "sourceDocument": "/gana-shakti-catalogue.pdf",
+      "reviews": []
+    }
+  ]
+}

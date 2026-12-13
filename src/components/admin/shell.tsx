@@ -1,0 +1,7 @@
+"use client";
+import Link from "next/link";
+import {usePathname} from "next/navigation";
+import {logout} from "@/app/admin/actions";
+import {Icon} from "@/components/icon";
+import type {ReactNode} from "react";
+export function AdminShell({user,children}:{user:{email:string}|null;children:ReactNode}){const path=usePathname();if(!user)return <div className="admin-login-page">{children}</div>;return <div className="admin-shell"><aside className="admin-sidebar"><Link href="/admin" className="admin-wordmark">Gana<span>Shakti</span><small>CONTENT MANAGER</small></Link><nav aria-label="Content management"><Link className={(path==="/admin"||path.startsWith("/admin/products"))?"active":""} href="/admin"><Icon name="layers"/>Products</Link><Link className={path.startsWith("/admin/media")?"active":""} href="/admin/media"><Icon name="image"/>Image uploads</Link><Link className={path.startsWith("/admin/content")?"active":""} href="/admin/content"><Icon name="file"/>Website content</Link><Link className={path.startsWith("/admin/enquiries")?"active":""} href="/admin/enquiries"><Icon name="mail"/>Enquiries</Link><Link className={path==="/admin/account"?"active":""} href="/admin/account"><Icon name="shield"/>Account</Link></nav><div className="admin-sidebar-bottom"><Link href="/" target="_blank">View website <Icon name="arrow"/></Link><p>{user.email}</p><form action={logout}><button>Sign out</button></form></div></aside><div className="admin-content">{children}</div></div>;}
